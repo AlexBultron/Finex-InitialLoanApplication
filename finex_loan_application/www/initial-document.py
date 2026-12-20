@@ -1,6 +1,6 @@
 import frappe
-from finex_crm.api import request_lead
-from finex_crm.setup import DATA, FILES
+from finex_loan_application.api import request_lead
+from finex_loan_application.setup import DATA, FILES
 no_cache=1
 
 def get_context(context):

@@ -2,7 +2,7 @@ import hashlib, re
 import frappe
 from frappe.utils import now_datetime, get_datetime
 from frappe.utils.file_manager import save_file
-from finex_crm.setup import DATA, FILES
+from finex_loan_application.setup import DATA, FILES
 
 def request_lead(token, lock=False):
     if not isinstance(token,str) or not re.fullmatch(r'[A-Za-z0-9_-]{43}',token): frappe.throw('Invalid or expired link')

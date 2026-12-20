@@ -2,7 +2,7 @@ import hashlib, secrets
 from urllib.parse import quote
 import frappe
 from frappe.utils import now_datetime, add_days, get_url
-from finex_crm.setup import REVIEWS
+from finex_loan_application.setup import REVIEWS
 
 def validate(doc, method=None):
     old=doc.get_doc_before_save()

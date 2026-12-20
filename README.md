@@ -1,15 +1,15 @@
-# FINEX CRM — development starter
+# FINEX Loan Application — development starter
 Custom Frappe v16 app. Not tested on a running Frappe instance. Do not use real customer data until reviewed and tested.
 
 ## Install
-Upload the contents of this folder to a GitHub repository named finex_crm. From your bench:
+Upload the contents of this folder to a GitHub repository named finex_loan_application. From your bench:
 
 ```sh
 bench --site nexus.finex backup --with-files
-bench get-app https://github.com/YOUR-ACCOUNT/finex_crm.git
-bench --site nexus.finex install-app finex_crm
+bench get-app --branch main finex_loan_application https://github.com/AlexBultron/Finex-InitialLoanApplication.git
+bench --site nexus.finex install-app finex_loan_application
 bench --site nexus.finex migrate
-bench build --app finex_crm
+bench build --app finex_loan_application
 bench --site nexus.finex clear-cache
 ```
 Restart your bench processes. Configure HTTPS and the site host_name before generating links.
@@ -21,3 +21,6 @@ Move a test Lead to Collect Requirements, save, copy link, submit dummy document
 
 ## Production blockers
 Add a company privacy notice and consent audit, malware scanning/quarantine, upload and request rate limits, HTTPS, secure backups, token redaction from proxy logs, and retention policy. Test guest CSRF behavior, private attachment authorization, concurrent submissions, permission-level enforcement and all hooks on your installed Frappe version. Review privileged submission endpoint and audit controls before release. Do not expose bench start publicly. No live integration testing was performed.
+
+## Renamed app
+This package replaces the app identity finex_crm with finex_loan_application. Install on a site where the old app is not installed; existing installations require a planned migration, not a second installation.
