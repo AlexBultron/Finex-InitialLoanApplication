@@ -7,6 +7,7 @@ no_cache = 1
 
 
 def get_context(context):
+    print("FINEX CONTROLLER EXECUTED", flush=True)
     context.no_cache = 1
     context.valid = False
 
