@@ -48,7 +48,14 @@ def save(token,final=0,submit_loan=0,submit_item=None):
     final=str(final)=='1'
     incoming=json.loads(frappe.form_dict.get('values') or '{}')
     if not isinstance(incoming,dict) or len(json.dumps(incoming))>500000: frappe.throw('Invalid form')
-    s=state(doc); values=s.setdefault('values',{}); values.update(incoming)
+    s=state(doc)
+    # Upgrade a previously confirmed submission before merging unrelated draft edits.
+    from .verification import fingerprint, raw_evidence
+    previous=s.get('submitted',{}).get('E01')
+    _, old_digital=raw_evidence(doc,'E01')
+    if old_digital and previous==fingerprint(doc,'E01',[],True,legacy=True):
+        s['submitted']['E01']=fingerprint(doc,'E01',[],True)
+    values=s.setdefault('values',{}); values.update(incoming)
     if values.get('draft_consent')!='yes': frappe.throw('Consent to store application required')
     for k in ('first_name','middle_name','last_name','suffix','gender','date_of_birth','business_name','industry_group','bir_tin'):
         if k in values: doc.set('finex_'+k,values[k] or None)
@@ -80,7 +87,7 @@ def save(token,final=0,submit_loan=0,submit_item=None):
         from .verification import fingerprint
         doc.finex_redesign_data=json.dumps(s,ensure_ascii=False)
         from .verification import raw_evidence
-        s.setdefault('submitted',{})[k]=fingerprint(doc,k,*raw_evidence(doc,k))
+        s.setdefault('submitted',{})[k]=fingerprint(doc,k,[],True) if k=='E01' else fingerprint(doc,k,*raw_evidence(doc,k))
     if final:
         for k in ('first_name','last_name','gender','date_of_birth','industry_group','business_name','registration_type','registration_number','audited','loan_amount','loan_purpose','bir_tin'):
             if not values.get(k): frappe.throw('Required: '+k)
@@ -97,4 +104,4 @@ def save(token,final=0,submit_loan=0,submit_item=None):
         doc.finex_submission='Under Review'; doc.finex_token_hash=None; doc.finex_link=None
     else: doc.finex_submission='In Progress'
     doc.finex_redesign_data=json.dumps(s,ensure_ascii=False); doc.finex_last_saved=now_datetime(); doc.flags.finex_client_submission=True; doc.save(ignore_permissions=True)
-    return {'saved':True,'submitted':final,'ci_url':('/app/lead/'+doc.name) if ci_ready(doc) else None,'counts':{k:len(v) for k,v in files.items()}}
+    return {'saved':True,'submitted':final,'ci_url':('/app/lead/'+doc.name) if ci_ready(doc) else None,'loan_submitted':ci_ready(doc),'counts':{k:len(v) for k,v in files.items()}}

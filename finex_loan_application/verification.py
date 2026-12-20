@@ -48,18 +48,21 @@ def raw_evidence(doc,i):
 def evidence(doc,i):
     from .redesign import state
     files,digital=raw_evidence(doc,i)
+    if i=='E01': files=[]  # Only a validated digital form qualifies.
     if i in CLIENT_IDS and doc.get('finex_submission')!='Under Review':
         submitted=state(doc).get('submitted',{})
-        if submitted.get(i)!=fingerprint(doc,i,files,digital): return [],False
+        if submitted.get(i) not in (fingerprint(doc,i,files,digital),fingerprint(doc,i,files,digital,legacy=True)): return [],False
     return files,digital
 
-def fingerprint(doc,i,files,digital):
+def fingerprint(doc,i,files,digital,legacy=False):
     import hashlib,json
     from .redesign import state
     v=state(doc).get('values',{})
     keys={'E02':['privacy_agree','privacy_signature'],'E06':['insurance_number'],'E08':['articles_agree','articles_signature'],'E04':['business_address'],'E05':['borrower_address'],'E07':['registration_number'],'E09':['gis_number']}
     payload={k:v.get(k) for k in keys.get(i,[])}
-    if i=='E01': payload={k:v[k] for k in v if k not in {'privacy_agree','privacy_signature','articles_agree','articles_signature','insurance_number','business_address','borrower_address','gis_number','draft_consent'}}
+    if i=='E01':
+        if legacy: payload={k:v[k] for k in v if k not in {'privacy_agree','privacy_signature','articles_agree','articles_signature','insurance_number','business_address','borrower_address','gis_number','draft_consent'}}
+        else: payload={k:v.get(k) or '' for k in ('first_name','middle_name','last_name','suffix','gender','date_of_birth','industry_group','business_name','loan_amount','loan_purpose','business_type','trade_name','nature','years','employees','bir_tin','office_address','business_email','business_phone','revenue','expenses','owners','accounts','loans','primary','secondary','aml','surety','loan_signature')}
     if i=='V07': payload=doc.get('finex_ci_location')
     if i=='V08': payload=doc.get('finex_ci_status')
     return hashlib.sha256(json.dumps([sorted(set(files)),bool(digital),payload],sort_keys=True,default=str).encode()).hexdigest()
@@ -99,7 +102,7 @@ def review_data(lead):
     for i,k in KEYS.items():
         files,digital=evidence(doc,i)
         rows.append(dict(id=i,label=ITEMS[i],files=files,digital=digital,status=effective_status(doc,i)))
-    return dict(rows=rows,values=v,writable=bool(frappe.has_permission('Lead','write',doc=doc)),location=doc.get('finex_ci_location'),compliance=doc.get('finex_ci_status'))
+    return dict(rows=rows,values=v,loan_draft=bool(v) and not rows[0]['digital'],loan_complete=__import__('finex_loan_application.redesign',fromlist=['loan_complete']).loan_complete(v),writable=bool(frappe.has_permission('Lead','write',doc=doc)),location=doc.get('finex_ci_location'),compliance=doc.get('finex_ci_status'))
 
 @frappe.whitelist(methods=['POST'])
 def set_status(lead,key,status):
