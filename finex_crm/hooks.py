@@ -1,0 +1,12 @@
+app_name = 'finex_crm'
+app_title = 'FINEX CRM'
+app_publisher = 'FINEX'
+app_description = 'Lead document collection'
+app_email = 'admin@example.invalid'
+app_license = 'MIT'
+required_apps = ['erpnext']
+after_install = 'finex_crm.setup.install'
+after_migrate = 'finex_crm.setup.install'
+doc_events = {'Lead': {'validate': 'finex_crm.workflow.validate', 'on_update': 'finex_crm.workflow.opportunity'}}
+doctype_js = {'Lead': 'public/js/lead.js'}
+doctype_list_js = {'Lead': 'public/js/lead_list.js'}

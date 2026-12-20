@@ -1,0 +1,28 @@
+import frappe
+from frappe.custom.doctype.custom_field.custom_field import create_custom_fields
+
+FILES = {'birth_certificate':'Birth Certificate','valid_id_1':'Valid ID 1','valid_id_2':'Valid ID 2','bank_statements':'Bank Statements','itr':'ITR','ar_report':'Accounts Receivable Report','stock_report':'Stock Report'}
+DATA = {'first_name':'First Name','middle_name':'Middle Name','last_name':'Last Name','suffix':'Suffix','gender':'Gender','date_of_birth':'Date of Birth','business_name':'Registered Business Name','taxpayer_type':'Taxpayer Type','sec_number':'SEC Number','dti_bnn':'DTI BNN','cda_number':'CDA Number','bir_tin':'BIR TIN'}
+REVIEWS = list(FILES) + ['sec_number','dti_bnn','cda_number','bir_tin']
+STAGES = ['New Lead','Contacted','Collect Requirements','Qualified','Converted / Won','Closed / Loss']
+
+def install():
+    fields=[]
+    def add(name,label,kind='Data',**kw):
+        fields.append(dict(fieldname='finex_'+name,label=label,fieldtype=kind,insert_after=fields[-1]['fieldname'] if fields else 'status',**kw))
+    add('stage','FINEX Lead Status','Select',options='\n'.join(STAGES),default=STAGES[0],in_list_view=1)
+    add('initial_tab','Initial Documents','Tab Break')
+    add('link','Initial Document Link',read_only=1,permlevel=1)
+    add('token_hash','Token Hash',hidden=1,read_only=1,permlevel=1)
+    add('expires','Link Expiration','Datetime',read_only=1,permlevel=1)
+    add('submission','Document Submission Status','Select',options='Not Requested\nPending\nUnder Review',default='Not Requested',read_only=1)
+    add('review_tab','Documents Review','Tab Break')
+    for key,label in DATA.items():
+        add(key,label,'Date' if key=='date_of_birth' else 'Data',read_only=1,permlevel=1)
+    for key,label in FILES.items():
+        add(key,label,'Attach',read_only=1,permlevel=1)
+    for key in REVIEWS:
+        add(key+'_review',(FILES.get(key) or DATA[key])+' Verification','Select',options='Not Verified\nVerified\nRejected\nNot Applicable',default='Not Verified',permlevel=1)
+    add('review_log','Verification Audit','Long Text',read_only=1,permlevel=1)
+    add('opportunity','FINEX Opportunity','Link',options='Opportunity',read_only=1)
+    create_custom_fields({'Lead':fields},update=True)
