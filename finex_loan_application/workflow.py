@@ -14,13 +14,16 @@ def validate(doc, method=None):
         doc.finex_expires=add_days(now_datetime(),7)
         doc.finex_link=get_url('/initial-document')+'?token='+quote(token)
         doc.finex_submission='Pending'
+    from .verification import KEYS, synchronize
+    synchronize(doc,old)
     if old:
-        for key in REVIEWS:
+        for key in set(REVIEWS)-set(KEYS.values()):
             field='finex_'+key+'_review'
             if doc.get(field)!=old.get(field):
                 if not (doc.flags.finex_client_submission and doc.get(field) == 'Not Verified') and not set(frappe.get_roles()) & {'System Manager','FINEX Reviewer'}:
                     frappe.throw('Only authorized reviewers can verify documents')
-                if doc.get(field)=='Verified' and not doc.get('finex_'+key):
+                i=next((i for i,k in KEYS.items() if k==key),None)
+                if doc.get(field)=='Verified' and not (any(evidence(doc,i)) if i else doc.get('finex_'+key)):
                     frappe.throw('Missing requirement: '+key)
                 doc.finex_review_log=(doc.finex_review_log or '')+'\n'+str(now_datetime())+' '+frappe.session.user+' '+key+': '+str(doc.get(field))
     if doc.finex_stage=='Qualified':

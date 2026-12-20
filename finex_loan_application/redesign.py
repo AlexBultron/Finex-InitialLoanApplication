@@ -23,7 +23,8 @@ def loan_complete(values):
     return values['industry_group'] in GROUPS
 
 def ci_ready(doc):
-    return doc.get('finex_submission') in ('In Progress','Under Review') and loan_complete(state(doc).get('values',{}))
+    from .verification import evidence
+    return doc.get('finex_submission') in ('In Progress','Under Review') and evidence(doc,'E01')[1]
 
 def filename(doc,label,ext):
     clean=lambda x: re.sub(r'[^\w]','',str(x or ''),flags=re.UNICODE)[:60] or 'Unknown'
@@ -41,7 +42,7 @@ def required(item,values):
     return False
 
 @frappe.whitelist(allow_guest=True,methods=['POST'])
-def save(token,final=0):
+def save(token,final=0,submit_loan=0,submit_item=None):
     from .api import request_lead
     doc=request_lead(token,True)
     final=str(final)=='1'
@@ -64,7 +65,23 @@ def save(token,final=0):
             data=upload.stream.read(10485761)
             ext='pdf' if data.startswith(b'%PDF-') else 'png' if data.startswith(b'\x89PNG\r\n\x1a\n') else 'jpg' if data.startswith(b'\xff\xd8\xff') else None
             if not ext or len(data)>10485760: frappe.throw('Invalid file or exceeds 10 MB')
-            url=store(doc,item['name'],data,ext,field); files.setdefault(k,[]).append(url); doc.set(field,url); doc.set(field+'_review','Not Verified')
+            url=store(doc,item['name'],data,ext,field); files.setdefault(k,[]).append(url); doc.set(field,url)
+    if str(submit_loan)=='1': submit_item='E01'
+    if submit_item:
+        if submit_item not in {i['id'] for i in items}: frappe.throw('Invalid requirement')
+        k=submit_item
+        ok=bool(files.get(k) or doc.get('finex_req_'+k.lower()))
+        if k=='E01': ok=loan_complete(values)
+        if k=='E02': ok=values.get('privacy_agree')=='yes' and bool(values.get('privacy_signature'))
+        if k=='E06': ok=bool(values.get('insurance_number'))
+        if k=='E08': ok=values.get('articles_agree')=='yes' and bool(values.get('articles_signature'))
+        if k in ('E04','E05','E07','E09'): ok=ok and bool(values.get({'E04':'business_address','E05':'borrower_address','E07':'registration_number','E09':'gis_number'}[k]))
+        if not ok: frappe.throw('Complete the requirement before submitting')
+        from .verification import fingerprint
+        doc.finex_redesign_data=json.dumps(s,ensure_ascii=False)
+        urls=list(files.get(k,[]))
+        if doc.get('finex_req_'+k.lower()): urls.append(doc.get('finex_req_'+k.lower()))
+        s.setdefault('submitted',{})[k]=fingerprint(doc,k,urls,k in ('E01','E02','E06','E08'))
     if final:
         for k in ('first_name','last_name','gender','date_of_birth','industry_group','business_name','registration_type','registration_number','audited','loan_amount','loan_purpose','bir_tin'):
             if not values.get(k): frappe.throw('Required: '+k)
