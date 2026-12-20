@@ -3,6 +3,9 @@ from frappe.custom.doctype.custom_field.custom_field import create_custom_fields
 
 FILES = {'birth_certificate':'Birth Certificate','valid_id_1':'Valid ID 1','valid_id_2':'Valid ID 2','bank_statements':'Bank Statements','itr':'ITR','ar_report':'Accounts Receivable Report','stock_report':'Stock Report'}
 DATA = {'first_name':'First Name','middle_name':'Middle Name','last_name':'Last Name','suffix':'Suffix','gender':'Gender','date_of_birth':'Date of Birth','business_name':'Registered Business Name','taxpayer_type':'Taxpayer Type','sec_number':'SEC Number','dti_bnn':'DTI BNN','cda_number':'CDA Number','bir_tin':'BIR TIN'}
+from finex_loan_application.requirements import GROUPS, CLIENT_FILES, CI_FILES
+FILES.update(CLIENT_FILES)
+DATA["industry_group"]="Industry Group"
 REVIEWS = list(FILES) + ['sec_number','dti_bnn','cda_number','bir_tin']
 STAGES = ['New Lead','Contacted','Collect Requirements','Qualified','Converted / Won','Closed / Loss']
 
@@ -25,11 +28,16 @@ def install():
         add(key,label,'Attach',read_only=1,permlevel=1)
     for key in REVIEWS:
         add(key+'_review',(FILES.get(key) or DATA[key])+' Verification','Select',options='Not Verified\nIn Progress\nVerified\nRejected\nNot Applicable',default='Not Verified',permlevel=1)
+    for key,label in CI_FILES.items():
+        add(key,label,'Attach',read_only=1,permlevel=1)
+    add('ci_location','CI Map Coordinates',read_only=1,permlevel=1)
+    add('ci_status','CI Compliance Status','Select',options='In Progress\nSuccess\nDenied',default='In Progress',read_only=1,permlevel=1)
+    add('ci_log','CI Audit','Long Text',read_only=1,permlevel=1)
     add('review_log','Verification Audit','Long Text',read_only=1,permlevel=1)
     add('opportunity','FINEX Opportunity','Link',options='Opportunity',read_only=1)
     existing = frappe.db.exists('Custom Field', {'dt':'Lead','fieldname':'finex_stage'})
     if existing:
-        fields = [f for f in fields if f['fieldname'] in ('finex_submission','finex_draft_step','finex_last_saved')]
+        fields = [f for f in fields if not frappe.db.exists('Custom Field', {'dt':'Lead','fieldname':f['fieldname']}) or f['fieldname'] in ('finex_submission','finex_draft_step','finex_last_saved')]
     create_custom_fields({'Lead':fields},update=True)
     from finex_loan_application.verification import install as install_panel
     install_panel()

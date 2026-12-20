@@ -14,3 +14,14 @@ def install():
                 field.options = options
                 field.save(ignore_permissions=True)
     frappe.clear_cache(doctype='Lead')
+
+@frappe.whitelist(methods=['POST'])
+def set_status(lead,key,status):
+    if not set(frappe.get_roles()) & {'System Manager','FINEX Reviewer'}: frappe.throw('Reviewer role required',frappe.PermissionError)
+    if key not in REVIEWS or status not in ('Not Verified','In Progress','Verified','Rejected','Not Applicable'): frappe.throw('Invalid status')
+    doc=frappe.get_doc('Lead',lead)
+    doc.check_permission('write')
+    if not doc.get('finex_'+key): frappe.throw('Document missing')
+    doc.set('finex_'+key+'_review',status)
+    doc.save(ignore_permissions=True)
+    return status

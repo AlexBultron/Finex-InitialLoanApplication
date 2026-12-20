@@ -1,0 +1,3768 @@
+{
+  "Transport & logistics": {
+    "industries": [
+      "Transport / Logistics",
+      "Logistics",
+      "Transportation",
+      "Airline"
+    ],
+    "requirements": [
+      {
+        "id": "E01",
+        "name": "Loan Application Form",
+        "level": "Required"
+      },
+      {
+        "id": "E02",
+        "name": "Data Privacy Consent (Signed)",
+        "level": "Required"
+      },
+      {
+        "id": "E03",
+        "name": "Valid IDs",
+        "level": "Required"
+      },
+      {
+        "id": "E04",
+        "name": "Proof of Address - Business",
+        "level": "Required"
+      },
+      {
+        "id": "E05",
+        "name": "Proof of Address - Borrowers",
+        "level": "Required"
+      },
+      {
+        "id": "E06",
+        "name": "Credit Life Insurance Application",
+        "level": "Required"
+      },
+      {
+        "id": "E07",
+        "name": "DTI / SEC Registration",
+        "level": "Required"
+      },
+      {
+        "id": "E08",
+        "name": "Articles and By-Laws",
+        "level": "Required if SEC-registered (N/A for DTI sole proprietor)"
+      },
+      {
+        "id": "E09",
+        "name": "GIS",
+        "level": "Required if SEC-registered (N/A for DTI sole proprietor)"
+      },
+      {
+        "id": "E10",
+        "name": "Mayor's Permit",
+        "level": "Required"
+      },
+      {
+        "id": "E11",
+        "name": "BIR Form 2303",
+        "level": "Required"
+      },
+      {
+        "id": "E12",
+        "name": "Barangay Permit",
+        "level": "Required"
+      },
+      {
+        "id": "E13",
+        "name": "Business Profile",
+        "level": "Required"
+      },
+      {
+        "id": "E14",
+        "name": "Audited Financial Statements (2023, 2024, 2025)",
+        "level": "Required if the business has audited FS (cut-off to confirm)"
+      },
+      {
+        "id": "E15",
+        "name": "ITR (2023, 2024, 2025)",
+        "level": "Required"
+      },
+      {
+        "id": "E16",
+        "name": "Existing Loan Schedule",
+        "level": "Required"
+      },
+      {
+        "id": "E17",
+        "name": "Bank Account & Authorised Signatory Disclosure Form",
+        "level": "Required"
+      },
+      {
+        "id": "E18",
+        "name": "Bank Statements (newest to oldest)",
+        "level": "Required"
+      },
+      {
+        "id": "E19",
+        "name": "Internal CI Report",
+        "level": "Required"
+      },
+      {
+        "id": "E20",
+        "name": "CRIF eKYC Checklist",
+        "level": "Required"
+      },
+      {
+        "id": "E21",
+        "name": "CRIF/CIC/NFIS/BAP/Loandex - Business",
+        "level": "Required"
+      },
+      {
+        "id": "E22",
+        "name": "CRIF/CIC/NFIS/BAP/Loandex - Borrower 1",
+        "level": "Required"
+      },
+      {
+        "id": "E23",
+        "name": "CRIF/CIC/NFIS/BAP/Loandex - Borrower 2",
+        "level": "Required if there is a Borrower 2"
+      },
+      {
+        "id": "E24",
+        "name": "AML / PEP / Sanctions Screening / Court Filings",
+        "level": "Required"
+      },
+      {
+        "id": "E25",
+        "name": "Adverse Media / Social Media / Online Search",
+        "level": "Required"
+      },
+      {
+        "id": "E26",
+        "name": "(CRO) First Call / Interview Report",
+        "level": "Required"
+      },
+      {
+        "id": "C01",
+        "name": "In-House Financial Statements (2025)",
+        "level": "Required"
+      },
+      {
+        "id": "C02",
+        "name": "Interim Financial Statements (Q1-Q4)",
+        "level": "Required"
+      },
+      {
+        "id": "C03",
+        "name": "Aging Receivables",
+        "level": "Required"
+      },
+      {
+        "id": "C04",
+        "name": "Aging Payables",
+        "level": "If applicable"
+      },
+      {
+        "id": "C05",
+        "name": "Trade References",
+        "level": "Required"
+      },
+      {
+        "id": "C06",
+        "name": "Purchase Orders",
+        "level": "If applicable"
+      },
+      {
+        "id": "C07",
+        "name": "Contracts / Award Letter(s)",
+        "level": "Required"
+      },
+      {
+        "id": "C08",
+        "name": "Sales Invoices",
+        "level": "Required"
+      },
+      {
+        "id": "C09",
+        "name": "Secretary's Certificate / Board Resolution",
+        "level": "Required if SEC-registered (N/A for DTI sole proprietor)"
+      },
+      {
+        "id": "C10",
+        "name": "Bank Statement Analysis",
+        "level": "Required"
+      },
+      {
+        "id": "C11",
+        "name": "Financial Statement Analysis",
+        "level": "Required"
+      },
+      {
+        "id": "C12",
+        "name": "Cash Flow Analysis",
+        "level": "Required"
+      },
+      {
+        "id": "C13",
+        "name": "Borrowing Data / Debt Service Capacity Analysis",
+        "level": "Required"
+      },
+      {
+        "id": "C14",
+        "name": "Ratio Analysis",
+        "level": "Required"
+      },
+      {
+        "id": "V01",
+        "name": "(CRO) Call Report - Secondary Interview & Visitation",
+        "level": "Required"
+      },
+      {
+        "id": "V02",
+        "name": "(CRO) Borrowing Data Sheet",
+        "level": "Required"
+      },
+      {
+        "id": "V03",
+        "name": "Business Verification Report - External CI",
+        "level": "Required"
+      },
+      {
+        "id": "V04",
+        "name": "Residence Verification Report - External CI",
+        "level": "Required"
+      },
+      {
+        "id": "V05",
+        "name": "BPLO and Barangay Verification",
+        "level": "Required"
+      },
+      {
+        "id": "V06",
+        "name": "Geo-tagged Photos",
+        "level": "Required"
+      },
+      {
+        "id": "V07",
+        "name": "Google Maps Printout",
+        "level": "Required"
+      },
+      {
+        "id": "V08",
+        "name": "Compliance File Review Certification",
+        "level": "Required"
+      }
+    ]
+  },
+  "Trading & distribution (B2B)": {
+    "industries": [
+      "Trading / Distribution",
+      "Retail & Wholesale",
+      "Printing & Office Supplies",
+      "Auto Supplies",
+      "Automotive",
+      "Energy & Utility Supplies",
+      "Consumer Products"
+    ],
+    "requirements": [
+      {
+        "id": "E01",
+        "name": "Loan Application Form",
+        "level": "Required"
+      },
+      {
+        "id": "E02",
+        "name": "Data Privacy Consent (Signed)",
+        "level": "Required"
+      },
+      {
+        "id": "E03",
+        "name": "Valid IDs",
+        "level": "Required"
+      },
+      {
+        "id": "E04",
+        "name": "Proof of Address - Business",
+        "level": "Required"
+      },
+      {
+        "id": "E05",
+        "name": "Proof of Address - Borrowers",
+        "level": "Required"
+      },
+      {
+        "id": "E06",
+        "name": "Credit Life Insurance Application",
+        "level": "Required"
+      },
+      {
+        "id": "E07",
+        "name": "DTI / SEC Registration",
+        "level": "Required"
+      },
+      {
+        "id": "E08",
+        "name": "Articles and By-Laws",
+        "level": "Required if SEC-registered (N/A for DTI sole proprietor)"
+      },
+      {
+        "id": "E09",
+        "name": "GIS",
+        "level": "Required if SEC-registered (N/A for DTI sole proprietor)"
+      },
+      {
+        "id": "E10",
+        "name": "Mayor's Permit",
+        "level": "Required"
+      },
+      {
+        "id": "E11",
+        "name": "BIR Form 2303",
+        "level": "Required"
+      },
+      {
+        "id": "E12",
+        "name": "Barangay Permit",
+        "level": "Required"
+      },
+      {
+        "id": "E13",
+        "name": "Business Profile",
+        "level": "Required"
+      },
+      {
+        "id": "E14",
+        "name": "Audited Financial Statements (2023, 2024, 2025)",
+        "level": "Required if the business has audited FS (cut-off to confirm)"
+      },
+      {
+        "id": "E15",
+        "name": "ITR (2023, 2024, 2025)",
+        "level": "Required"
+      },
+      {
+        "id": "E16",
+        "name": "Existing Loan Schedule",
+        "level": "Required"
+      },
+      {
+        "id": "E17",
+        "name": "Bank Account & Authorised Signatory Disclosure Form",
+        "level": "Required"
+      },
+      {
+        "id": "E18",
+        "name": "Bank Statements (newest to oldest)",
+        "level": "Required"
+      },
+      {
+        "id": "E19",
+        "name": "Internal CI Report",
+        "level": "Required"
+      },
+      {
+        "id": "E20",
+        "name": "CRIF eKYC Checklist",
+        "level": "Required"
+      },
+      {
+        "id": "E21",
+        "name": "CRIF/CIC/NFIS/BAP/Loandex - Business",
+        "level": "Required"
+      },
+      {
+        "id": "E22",
+        "name": "CRIF/CIC/NFIS/BAP/Loandex - Borrower 1",
+        "level": "Required"
+      },
+      {
+        "id": "E23",
+        "name": "CRIF/CIC/NFIS/BAP/Loandex - Borrower 2",
+        "level": "Required if there is a Borrower 2"
+      },
+      {
+        "id": "E24",
+        "name": "AML / PEP / Sanctions Screening / Court Filings",
+        "level": "Required"
+      },
+      {
+        "id": "E25",
+        "name": "Adverse Media / Social Media / Online Search",
+        "level": "Required"
+      },
+      {
+        "id": "E26",
+        "name": "(CRO) First Call / Interview Report",
+        "level": "Required"
+      },
+      {
+        "id": "C01",
+        "name": "In-House Financial Statements (2025)",
+        "level": "Required"
+      },
+      {
+        "id": "C02",
+        "name": "Interim Financial Statements (Q1-Q4)",
+        "level": "Required"
+      },
+      {
+        "id": "C03",
+        "name": "Aging Receivables",
+        "level": "Required"
+      },
+      {
+        "id": "C04",
+        "name": "Aging Payables",
+        "level": "Required"
+      },
+      {
+        "id": "C05",
+        "name": "Trade References",
+        "level": "Required"
+      },
+      {
+        "id": "C06",
+        "name": "Purchase Orders",
+        "level": "Required"
+      },
+      {
+        "id": "C07",
+        "name": "Contracts / Award Letter(s)",
+        "level": "If applicable"
+      },
+      {
+        "id": "C08",
+        "name": "Sales Invoices",
+        "level": "Required"
+      },
+      {
+        "id": "C09",
+        "name": "Secretary's Certificate / Board Resolution",
+        "level": "Required if SEC-registered (N/A for DTI sole proprietor)"
+      },
+      {
+        "id": "C10",
+        "name": "Bank Statement Analysis",
+        "level": "Required"
+      },
+      {
+        "id": "C11",
+        "name": "Financial Statement Analysis",
+        "level": "Required"
+      },
+      {
+        "id": "C12",
+        "name": "Cash Flow Analysis",
+        "level": "Required"
+      },
+      {
+        "id": "C13",
+        "name": "Borrowing Data / Debt Service Capacity Analysis",
+        "level": "Required"
+      },
+      {
+        "id": "C14",
+        "name": "Ratio Analysis",
+        "level": "Required"
+      },
+      {
+        "id": "V01",
+        "name": "(CRO) Call Report - Secondary Interview & Visitation",
+        "level": "Required"
+      },
+      {
+        "id": "V02",
+        "name": "(CRO) Borrowing Data Sheet",
+        "level": "Required"
+      },
+      {
+        "id": "V03",
+        "name": "Business Verification Report - External CI",
+        "level": "Required"
+      },
+      {
+        "id": "V04",
+        "name": "Residence Verification Report - External CI",
+        "level": "Required"
+      },
+      {
+        "id": "V05",
+        "name": "BPLO and Barangay Verification",
+        "level": "Required"
+      },
+      {
+        "id": "V06",
+        "name": "Geo-tagged Photos",
+        "level": "Required"
+      },
+      {
+        "id": "V07",
+        "name": "Google Maps Printout",
+        "level": "Required"
+      },
+      {
+        "id": "V08",
+        "name": "Compliance File Review Certification",
+        "level": "Required"
+      }
+    ]
+  },
+  "Retail & e-commerce (B2C)": {
+    "industries": [
+      "Retail",
+      "Department Stores",
+      "Grocery",
+      "Apparel & Accessories",
+      "Ecommerce",
+      "Online Auctions"
+    ],
+    "requirements": [
+      {
+        "id": "E01",
+        "name": "Loan Application Form",
+        "level": "Required"
+      },
+      {
+        "id": "E02",
+        "name": "Data Privacy Consent (Signed)",
+        "level": "Required"
+      },
+      {
+        "id": "E03",
+        "name": "Valid IDs",
+        "level": "Required"
+      },
+      {
+        "id": "E04",
+        "name": "Proof of Address - Business",
+        "level": "Required"
+      },
+      {
+        "id": "E05",
+        "name": "Proof of Address - Borrowers",
+        "level": "Required"
+      },
+      {
+        "id": "E06",
+        "name": "Credit Life Insurance Application",
+        "level": "Required"
+      },
+      {
+        "id": "E07",
+        "name": "DTI / SEC Registration",
+        "level": "Required"
+      },
+      {
+        "id": "E08",
+        "name": "Articles and By-Laws",
+        "level": "Required if SEC-registered (N/A for DTI sole proprietor)"
+      },
+      {
+        "id": "E09",
+        "name": "GIS",
+        "level": "Required if SEC-registered (N/A for DTI sole proprietor)"
+      },
+      {
+        "id": "E10",
+        "name": "Mayor's Permit",
+        "level": "Required"
+      },
+      {
+        "id": "E11",
+        "name": "BIR Form 2303",
+        "level": "Required"
+      },
+      {
+        "id": "E12",
+        "name": "Barangay Permit",
+        "level": "Required"
+      },
+      {
+        "id": "E13",
+        "name": "Business Profile",
+        "level": "Required"
+      },
+      {
+        "id": "E14",
+        "name": "Audited Financial Statements (2023, 2024, 2025)",
+        "level": "Required if the business has audited FS (cut-off to confirm)"
+      },
+      {
+        "id": "E15",
+        "name": "ITR (2023, 2024, 2025)",
+        "level": "Required"
+      },
+      {
+        "id": "E16",
+        "name": "Existing Loan Schedule",
+        "level": "Required"
+      },
+      {
+        "id": "E17",
+        "name": "Bank Account & Authorised Signatory Disclosure Form",
+        "level": "Required"
+      },
+      {
+        "id": "E18",
+        "name": "Bank Statements (newest to oldest)",
+        "level": "Required"
+      },
+      {
+        "id": "E19",
+        "name": "Internal CI Report",
+        "level": "Required"
+      },
+      {
+        "id": "E20",
+        "name": "CRIF eKYC Checklist",
+        "level": "Required"
+      },
+      {
+        "id": "E21",
+        "name": "CRIF/CIC/NFIS/BAP/Loandex - Business",
+        "level": "Required"
+      },
+      {
+        "id": "E22",
+        "name": "CRIF/CIC/NFIS/BAP/Loandex - Borrower 1",
+        "level": "Required"
+      },
+      {
+        "id": "E23",
+        "name": "CRIF/CIC/NFIS/BAP/Loandex - Borrower 2",
+        "level": "Required if there is a Borrower 2"
+      },
+      {
+        "id": "E24",
+        "name": "AML / PEP / Sanctions Screening / Court Filings",
+        "level": "Required"
+      },
+      {
+        "id": "E25",
+        "name": "Adverse Media / Social Media / Online Search",
+        "level": "Required"
+      },
+      {
+        "id": "E26",
+        "name": "(CRO) First Call / Interview Report",
+        "level": "Required"
+      },
+      {
+        "id": "C01",
+        "name": "In-House Financial Statements (2025)",
+        "level": "Required"
+      },
+      {
+        "id": "C02",
+        "name": "Interim Financial Statements (Q1-Q4)",
+        "level": "Required"
+      },
+      {
+        "id": "C03",
+        "name": "Aging Receivables",
+        "level": "If applicable"
+      },
+      {
+        "id": "C04",
+        "name": "Aging Payables",
+        "level": "Required"
+      },
+      {
+        "id": "C05",
+        "name": "Trade References",
+        "level": "Required"
+      },
+      {
+        "id": "C07",
+        "name": "Contracts / Award Letter(s)",
+        "level": "If applicable"
+      },
+      {
+        "id": "C08",
+        "name": "Sales Invoices",
+        "level": "Required"
+      },
+      {
+        "id": "C09",
+        "name": "Secretary's Certificate / Board Resolution",
+        "level": "Required if SEC-registered (N/A for DTI sole proprietor)"
+      },
+      {
+        "id": "C10",
+        "name": "Bank Statement Analysis",
+        "level": "Required"
+      },
+      {
+        "id": "C11",
+        "name": "Financial Statement Analysis",
+        "level": "Required"
+      },
+      {
+        "id": "C12",
+        "name": "Cash Flow Analysis",
+        "level": "Required"
+      },
+      {
+        "id": "C13",
+        "name": "Borrowing Data / Debt Service Capacity Analysis",
+        "level": "Required"
+      },
+      {
+        "id": "C14",
+        "name": "Ratio Analysis",
+        "level": "Required"
+      },
+      {
+        "id": "V01",
+        "name": "(CRO) Call Report - Secondary Interview & Visitation",
+        "level": "Required"
+      },
+      {
+        "id": "V02",
+        "name": "(CRO) Borrowing Data Sheet",
+        "level": "Required"
+      },
+      {
+        "id": "V03",
+        "name": "Business Verification Report - External CI",
+        "level": "Required"
+      },
+      {
+        "id": "V04",
+        "name": "Residence Verification Report - External CI",
+        "level": "Required"
+      },
+      {
+        "id": "V05",
+        "name": "BPLO and Barangay Verification",
+        "level": "Required"
+      },
+      {
+        "id": "V06",
+        "name": "Geo-tagged Photos",
+        "level": "Required"
+      },
+      {
+        "id": "V07",
+        "name": "Google Maps Printout",
+        "level": "Required"
+      },
+      {
+        "id": "V08",
+        "name": "Compliance File Review Certification",
+        "level": "Required"
+      },
+      {
+        "id": "C06",
+        "name": "Purchase Orders",
+        "level": "Not applicable"
+      }
+    ]
+  },
+  "Food & beverage": {
+    "industries": [
+      "Food & Beverage",
+      "Food",
+      "Beverage & Tobacco"
+    ],
+    "requirements": [
+      {
+        "id": "E01",
+        "name": "Loan Application Form",
+        "level": "Required"
+      },
+      {
+        "id": "E02",
+        "name": "Data Privacy Consent (Signed)",
+        "level": "Required"
+      },
+      {
+        "id": "E03",
+        "name": "Valid IDs",
+        "level": "Required"
+      },
+      {
+        "id": "E04",
+        "name": "Proof of Address - Business",
+        "level": "Required"
+      },
+      {
+        "id": "E05",
+        "name": "Proof of Address - Borrowers",
+        "level": "Required"
+      },
+      {
+        "id": "E06",
+        "name": "Credit Life Insurance Application",
+        "level": "Required"
+      },
+      {
+        "id": "E07",
+        "name": "DTI / SEC Registration",
+        "level": "Required"
+      },
+      {
+        "id": "E08",
+        "name": "Articles and By-Laws",
+        "level": "Required if SEC-registered (N/A for DTI sole proprietor)"
+      },
+      {
+        "id": "E09",
+        "name": "GIS",
+        "level": "Required if SEC-registered (N/A for DTI sole proprietor)"
+      },
+      {
+        "id": "E10",
+        "name": "Mayor's Permit",
+        "level": "Required"
+      },
+      {
+        "id": "E11",
+        "name": "BIR Form 2303",
+        "level": "Required"
+      },
+      {
+        "id": "E12",
+        "name": "Barangay Permit",
+        "level": "Required"
+      },
+      {
+        "id": "E13",
+        "name": "Business Profile",
+        "level": "Required"
+      },
+      {
+        "id": "E14",
+        "name": "Audited Financial Statements (2023, 2024, 2025)",
+        "level": "Required if the business has audited FS (cut-off to confirm)"
+      },
+      {
+        "id": "E15",
+        "name": "ITR (2023, 2024, 2025)",
+        "level": "Required"
+      },
+      {
+        "id": "E16",
+        "name": "Existing Loan Schedule",
+        "level": "Required"
+      },
+      {
+        "id": "E17",
+        "name": "Bank Account & Authorised Signatory Disclosure Form",
+        "level": "Required"
+      },
+      {
+        "id": "E18",
+        "name": "Bank Statements (newest to oldest)",
+        "level": "Required"
+      },
+      {
+        "id": "E19",
+        "name": "Internal CI Report",
+        "level": "Required"
+      },
+      {
+        "id": "E20",
+        "name": "CRIF eKYC Checklist",
+        "level": "Required"
+      },
+      {
+        "id": "E21",
+        "name": "CRIF/CIC/NFIS/BAP/Loandex - Business",
+        "level": "Required"
+      },
+      {
+        "id": "E22",
+        "name": "CRIF/CIC/NFIS/BAP/Loandex - Borrower 1",
+        "level": "Required"
+      },
+      {
+        "id": "E23",
+        "name": "CRIF/CIC/NFIS/BAP/Loandex - Borrower 2",
+        "level": "Required if there is a Borrower 2"
+      },
+      {
+        "id": "E24",
+        "name": "AML / PEP / Sanctions Screening / Court Filings",
+        "level": "Required"
+      },
+      {
+        "id": "E25",
+        "name": "Adverse Media / Social Media / Online Search",
+        "level": "Required"
+      },
+      {
+        "id": "E26",
+        "name": "(CRO) First Call / Interview Report",
+        "level": "Required"
+      },
+      {
+        "id": "C01",
+        "name": "In-House Financial Statements (2025)",
+        "level": "Required"
+      },
+      {
+        "id": "C02",
+        "name": "Interim Financial Statements (Q1-Q4)",
+        "level": "Required"
+      },
+      {
+        "id": "C03",
+        "name": "Aging Receivables",
+        "level": "If applicable"
+      },
+      {
+        "id": "C04",
+        "name": "Aging Payables",
+        "level": "Required"
+      },
+      {
+        "id": "C05",
+        "name": "Trade References",
+        "level": "Required"
+      },
+      {
+        "id": "C06",
+        "name": "Purchase Orders",
+        "level": "If applicable"
+      },
+      {
+        "id": "C07",
+        "name": "Contracts / Award Letter(s)",
+        "level": "If applicable"
+      },
+      {
+        "id": "C08",
+        "name": "Sales Invoices",
+        "level": "Required"
+      },
+      {
+        "id": "C09",
+        "name": "Secretary's Certificate / Board Resolution",
+        "level": "Required if SEC-registered (N/A for DTI sole proprietor)"
+      },
+      {
+        "id": "C10",
+        "name": "Bank Statement Analysis",
+        "level": "Required"
+      },
+      {
+        "id": "C11",
+        "name": "Financial Statement Analysis",
+        "level": "Required"
+      },
+      {
+        "id": "C12",
+        "name": "Cash Flow Analysis",
+        "level": "Required"
+      },
+      {
+        "id": "C13",
+        "name": "Borrowing Data / Debt Service Capacity Analysis",
+        "level": "Required"
+      },
+      {
+        "id": "C14",
+        "name": "Ratio Analysis",
+        "level": "Required"
+      },
+      {
+        "id": "V01",
+        "name": "(CRO) Call Report - Secondary Interview & Visitation",
+        "level": "Required"
+      },
+      {
+        "id": "V02",
+        "name": "(CRO) Borrowing Data Sheet",
+        "level": "Required"
+      },
+      {
+        "id": "V03",
+        "name": "Business Verification Report - External CI",
+        "level": "Required"
+      },
+      {
+        "id": "V04",
+        "name": "Residence Verification Report - External CI",
+        "level": "Required"
+      },
+      {
+        "id": "V05",
+        "name": "BPLO and Barangay Verification",
+        "level": "Required"
+      },
+      {
+        "id": "V06",
+        "name": "Geo-tagged Photos",
+        "level": "Required"
+      },
+      {
+        "id": "V07",
+        "name": "Google Maps Printout",
+        "level": "Required"
+      },
+      {
+        "id": "V08",
+        "name": "Compliance File Review Certification",
+        "level": "Required"
+      }
+    ]
+  },
+  "Health, pharma & FDA-regulated products": {
+    "industries": [
+      "Healthcare",
+      "Health Care",
+      "Medical Supplies",
+      "Pharmaceuticals",
+      "Biotechnology",
+      "Cosmetics",
+      "Soap & Detergent"
+    ],
+    "requirements": [
+      {
+        "id": "E01",
+        "name": "Loan Application Form",
+        "level": "Required"
+      },
+      {
+        "id": "E02",
+        "name": "Data Privacy Consent (Signed)",
+        "level": "Required"
+      },
+      {
+        "id": "E03",
+        "name": "Valid IDs",
+        "level": "Required"
+      },
+      {
+        "id": "E04",
+        "name": "Proof of Address - Business",
+        "level": "Required"
+      },
+      {
+        "id": "E05",
+        "name": "Proof of Address - Borrowers",
+        "level": "Required"
+      },
+      {
+        "id": "E06",
+        "name": "Credit Life Insurance Application",
+        "level": "Required"
+      },
+      {
+        "id": "E07",
+        "name": "DTI / SEC Registration",
+        "level": "Required"
+      },
+      {
+        "id": "E08",
+        "name": "Articles and By-Laws",
+        "level": "Required if SEC-registered (N/A for DTI sole proprietor)"
+      },
+      {
+        "id": "E09",
+        "name": "GIS",
+        "level": "Required if SEC-registered (N/A for DTI sole proprietor)"
+      },
+      {
+        "id": "E10",
+        "name": "Mayor's Permit",
+        "level": "Required"
+      },
+      {
+        "id": "E11",
+        "name": "BIR Form 2303",
+        "level": "Required"
+      },
+      {
+        "id": "E12",
+        "name": "Barangay Permit",
+        "level": "Required"
+      },
+      {
+        "id": "E13",
+        "name": "Business Profile",
+        "level": "Required"
+      },
+      {
+        "id": "E14",
+        "name": "Audited Financial Statements (2023, 2024, 2025)",
+        "level": "Required if the business has audited FS (cut-off to confirm)"
+      },
+      {
+        "id": "E15",
+        "name": "ITR (2023, 2024, 2025)",
+        "level": "Required"
+      },
+      {
+        "id": "E16",
+        "name": "Existing Loan Schedule",
+        "level": "Required"
+      },
+      {
+        "id": "E17",
+        "name": "Bank Account & Authorised Signatory Disclosure Form",
+        "level": "Required"
+      },
+      {
+        "id": "E18",
+        "name": "Bank Statements (newest to oldest)",
+        "level": "Required"
+      },
+      {
+        "id": "E19",
+        "name": "Internal CI Report",
+        "level": "Required"
+      },
+      {
+        "id": "E20",
+        "name": "CRIF eKYC Checklist",
+        "level": "Required"
+      },
+      {
+        "id": "E21",
+        "name": "CRIF/CIC/NFIS/BAP/Loandex - Business",
+        "level": "Required"
+      },
+      {
+        "id": "E22",
+        "name": "CRIF/CIC/NFIS/BAP/Loandex - Borrower 1",
+        "level": "Required"
+      },
+      {
+        "id": "E23",
+        "name": "CRIF/CIC/NFIS/BAP/Loandex - Borrower 2",
+        "level": "Required if there is a Borrower 2"
+      },
+      {
+        "id": "E24",
+        "name": "AML / PEP / Sanctions Screening / Court Filings",
+        "level": "Required"
+      },
+      {
+        "id": "E25",
+        "name": "Adverse Media / Social Media / Online Search",
+        "level": "Required"
+      },
+      {
+        "id": "E26",
+        "name": "(CRO) First Call / Interview Report",
+        "level": "Required"
+      },
+      {
+        "id": "C01",
+        "name": "In-House Financial Statements (2025)",
+        "level": "Required"
+      },
+      {
+        "id": "C02",
+        "name": "Interim Financial Statements (Q1-Q4)",
+        "level": "Required"
+      },
+      {
+        "id": "C03",
+        "name": "Aging Receivables",
+        "level": "Required"
+      },
+      {
+        "id": "C04",
+        "name": "Aging Payables",
+        "level": "Required"
+      },
+      {
+        "id": "C05",
+        "name": "Trade References",
+        "level": "Required"
+      },
+      {
+        "id": "C06",
+        "name": "Purchase Orders",
+        "level": "Required"
+      },
+      {
+        "id": "C07",
+        "name": "Contracts / Award Letter(s)",
+        "level": "If applicable"
+      },
+      {
+        "id": "C08",
+        "name": "Sales Invoices",
+        "level": "Required"
+      },
+      {
+        "id": "C09",
+        "name": "Secretary's Certificate / Board Resolution",
+        "level": "Required if SEC-registered (N/A for DTI sole proprietor)"
+      },
+      {
+        "id": "C10",
+        "name": "Bank Statement Analysis",
+        "level": "Required"
+      },
+      {
+        "id": "C11",
+        "name": "Financial Statement Analysis",
+        "level": "Required"
+      },
+      {
+        "id": "C12",
+        "name": "Cash Flow Analysis",
+        "level": "Required"
+      },
+      {
+        "id": "C13",
+        "name": "Borrowing Data / Debt Service Capacity Analysis",
+        "level": "Required"
+      },
+      {
+        "id": "C14",
+        "name": "Ratio Analysis",
+        "level": "Required"
+      },
+      {
+        "id": "V01",
+        "name": "(CRO) Call Report - Secondary Interview & Visitation",
+        "level": "Required"
+      },
+      {
+        "id": "V02",
+        "name": "(CRO) Borrowing Data Sheet",
+        "level": "Required"
+      },
+      {
+        "id": "V03",
+        "name": "Business Verification Report - External CI",
+        "level": "Required"
+      },
+      {
+        "id": "V04",
+        "name": "Residence Verification Report - External CI",
+        "level": "Required"
+      },
+      {
+        "id": "V05",
+        "name": "BPLO and Barangay Verification",
+        "level": "Required"
+      },
+      {
+        "id": "V06",
+        "name": "Geo-tagged Photos",
+        "level": "Required"
+      },
+      {
+        "id": "V07",
+        "name": "Google Maps Printout",
+        "level": "Required"
+      },
+      {
+        "id": "V08",
+        "name": "Compliance File Review Certification",
+        "level": "Required"
+      }
+    ]
+  },
+  "Manufacturing & industrial": {
+    "industries": [
+      "Manufacturing",
+      "Electronics",
+      "Semiconductors",
+      "Chemical",
+      "Aerospace",
+      "Defense"
+    ],
+    "requirements": [
+      {
+        "id": "E01",
+        "name": "Loan Application Form",
+        "level": "Required"
+      },
+      {
+        "id": "E02",
+        "name": "Data Privacy Consent (Signed)",
+        "level": "Required"
+      },
+      {
+        "id": "E03",
+        "name": "Valid IDs",
+        "level": "Required"
+      },
+      {
+        "id": "E04",
+        "name": "Proof of Address - Business",
+        "level": "Required"
+      },
+      {
+        "id": "E05",
+        "name": "Proof of Address - Borrowers",
+        "level": "Required"
+      },
+      {
+        "id": "E06",
+        "name": "Credit Life Insurance Application",
+        "level": "Required"
+      },
+      {
+        "id": "E07",
+        "name": "DTI / SEC Registration",
+        "level": "Required"
+      },
+      {
+        "id": "E08",
+        "name": "Articles and By-Laws",
+        "level": "Required if SEC-registered (N/A for DTI sole proprietor)"
+      },
+      {
+        "id": "E09",
+        "name": "GIS",
+        "level": "Required if SEC-registered (N/A for DTI sole proprietor)"
+      },
+      {
+        "id": "E10",
+        "name": "Mayor's Permit",
+        "level": "Required"
+      },
+      {
+        "id": "E11",
+        "name": "BIR Form 2303",
+        "level": "Required"
+      },
+      {
+        "id": "E12",
+        "name": "Barangay Permit",
+        "level": "Required"
+      },
+      {
+        "id": "E13",
+        "name": "Business Profile",
+        "level": "Required"
+      },
+      {
+        "id": "E14",
+        "name": "Audited Financial Statements (2023, 2024, 2025)",
+        "level": "Required if the business has audited FS (cut-off to confirm)"
+      },
+      {
+        "id": "E15",
+        "name": "ITR (2023, 2024, 2025)",
+        "level": "Required"
+      },
+      {
+        "id": "E16",
+        "name": "Existing Loan Schedule",
+        "level": "Required"
+      },
+      {
+        "id": "E17",
+        "name": "Bank Account & Authorised Signatory Disclosure Form",
+        "level": "Required"
+      },
+      {
+        "id": "E18",
+        "name": "Bank Statements (newest to oldest)",
+        "level": "Required"
+      },
+      {
+        "id": "E19",
+        "name": "Internal CI Report",
+        "level": "Required"
+      },
+      {
+        "id": "E20",
+        "name": "CRIF eKYC Checklist",
+        "level": "Required"
+      },
+      {
+        "id": "E21",
+        "name": "CRIF/CIC/NFIS/BAP/Loandex - Business",
+        "level": "Required"
+      },
+      {
+        "id": "E22",
+        "name": "CRIF/CIC/NFIS/BAP/Loandex - Borrower 1",
+        "level": "Required"
+      },
+      {
+        "id": "E23",
+        "name": "CRIF/CIC/NFIS/BAP/Loandex - Borrower 2",
+        "level": "Required if there is a Borrower 2"
+      },
+      {
+        "id": "E24",
+        "name": "AML / PEP / Sanctions Screening / Court Filings",
+        "level": "Required"
+      },
+      {
+        "id": "E25",
+        "name": "Adverse Media / Social Media / Online Search",
+        "level": "Required"
+      },
+      {
+        "id": "E26",
+        "name": "(CRO) First Call / Interview Report",
+        "level": "Required"
+      },
+      {
+        "id": "C01",
+        "name": "In-House Financial Statements (2025)",
+        "level": "Required"
+      },
+      {
+        "id": "C02",
+        "name": "Interim Financial Statements (Q1-Q4)",
+        "level": "Required"
+      },
+      {
+        "id": "C03",
+        "name": "Aging Receivables",
+        "level": "Required"
+      },
+      {
+        "id": "C04",
+        "name": "Aging Payables",
+        "level": "Required"
+      },
+      {
+        "id": "C05",
+        "name": "Trade References",
+        "level": "Required"
+      },
+      {
+        "id": "C06",
+        "name": "Purchase Orders",
+        "level": "Required"
+      },
+      {
+        "id": "C07",
+        "name": "Contracts / Award Letter(s)",
+        "level": "If applicable"
+      },
+      {
+        "id": "C08",
+        "name": "Sales Invoices",
+        "level": "Required"
+      },
+      {
+        "id": "C09",
+        "name": "Secretary's Certificate / Board Resolution",
+        "level": "Required if SEC-registered (N/A for DTI sole proprietor)"
+      },
+      {
+        "id": "C10",
+        "name": "Bank Statement Analysis",
+        "level": "Required"
+      },
+      {
+        "id": "C11",
+        "name": "Financial Statement Analysis",
+        "level": "Required"
+      },
+      {
+        "id": "C12",
+        "name": "Cash Flow Analysis",
+        "level": "Required"
+      },
+      {
+        "id": "C13",
+        "name": "Borrowing Data / Debt Service Capacity Analysis",
+        "level": "Required"
+      },
+      {
+        "id": "C14",
+        "name": "Ratio Analysis",
+        "level": "Required"
+      },
+      {
+        "id": "V01",
+        "name": "(CRO) Call Report - Secondary Interview & Visitation",
+        "level": "Required"
+      },
+      {
+        "id": "V02",
+        "name": "(CRO) Borrowing Data Sheet",
+        "level": "Required"
+      },
+      {
+        "id": "V03",
+        "name": "Business Verification Report - External CI",
+        "level": "Required"
+      },
+      {
+        "id": "V04",
+        "name": "Residence Verification Report - External CI",
+        "level": "Required"
+      },
+      {
+        "id": "V05",
+        "name": "BPLO and Barangay Verification",
+        "level": "Required"
+      },
+      {
+        "id": "V06",
+        "name": "Geo-tagged Photos",
+        "level": "Required"
+      },
+      {
+        "id": "V07",
+        "name": "Google Maps Printout",
+        "level": "Required"
+      },
+      {
+        "id": "V08",
+        "name": "Compliance File Review Certification",
+        "level": "Required"
+      }
+    ]
+  },
+  "Construction & real estate": {
+    "industries": [
+      "Construction",
+      "Real Estate Development"
+    ],
+    "requirements": [
+      {
+        "id": "E01",
+        "name": "Loan Application Form",
+        "level": "Required"
+      },
+      {
+        "id": "E02",
+        "name": "Data Privacy Consent (Signed)",
+        "level": "Required"
+      },
+      {
+        "id": "E03",
+        "name": "Valid IDs",
+        "level": "Required"
+      },
+      {
+        "id": "E04",
+        "name": "Proof of Address - Business",
+        "level": "Required"
+      },
+      {
+        "id": "E05",
+        "name": "Proof of Address - Borrowers",
+        "level": "Required"
+      },
+      {
+        "id": "E06",
+        "name": "Credit Life Insurance Application",
+        "level": "Required"
+      },
+      {
+        "id": "E07",
+        "name": "DTI / SEC Registration",
+        "level": "Required"
+      },
+      {
+        "id": "E08",
+        "name": "Articles and By-Laws",
+        "level": "Required if SEC-registered (N/A for DTI sole proprietor)"
+      },
+      {
+        "id": "E09",
+        "name": "GIS",
+        "level": "Required if SEC-registered (N/A for DTI sole proprietor)"
+      },
+      {
+        "id": "E10",
+        "name": "Mayor's Permit",
+        "level": "Required"
+      },
+      {
+        "id": "E11",
+        "name": "BIR Form 2303",
+        "level": "Required"
+      },
+      {
+        "id": "E12",
+        "name": "Barangay Permit",
+        "level": "Required"
+      },
+      {
+        "id": "E13",
+        "name": "Business Profile",
+        "level": "Required"
+      },
+      {
+        "id": "E14",
+        "name": "Audited Financial Statements (2023, 2024, 2025)",
+        "level": "Required if the business has audited FS (cut-off to confirm)"
+      },
+      {
+        "id": "E15",
+        "name": "ITR (2023, 2024, 2025)",
+        "level": "Required"
+      },
+      {
+        "id": "E16",
+        "name": "Existing Loan Schedule",
+        "level": "Required"
+      },
+      {
+        "id": "E17",
+        "name": "Bank Account & Authorised Signatory Disclosure Form",
+        "level": "Required"
+      },
+      {
+        "id": "E18",
+        "name": "Bank Statements (newest to oldest)",
+        "level": "Required"
+      },
+      {
+        "id": "E19",
+        "name": "Internal CI Report",
+        "level": "Required"
+      },
+      {
+        "id": "E20",
+        "name": "CRIF eKYC Checklist",
+        "level": "Required"
+      },
+      {
+        "id": "E21",
+        "name": "CRIF/CIC/NFIS/BAP/Loandex - Business",
+        "level": "Required"
+      },
+      {
+        "id": "E22",
+        "name": "CRIF/CIC/NFIS/BAP/Loandex - Borrower 1",
+        "level": "Required"
+      },
+      {
+        "id": "E23",
+        "name": "CRIF/CIC/NFIS/BAP/Loandex - Borrower 2",
+        "level": "Required if there is a Borrower 2"
+      },
+      {
+        "id": "E24",
+        "name": "AML / PEP / Sanctions Screening / Court Filings",
+        "level": "Required"
+      },
+      {
+        "id": "E25",
+        "name": "Adverse Media / Social Media / Online Search",
+        "level": "Required"
+      },
+      {
+        "id": "E26",
+        "name": "(CRO) First Call / Interview Report",
+        "level": "Required"
+      },
+      {
+        "id": "C01",
+        "name": "In-House Financial Statements (2025)",
+        "level": "Required"
+      },
+      {
+        "id": "C02",
+        "name": "Interim Financial Statements (Q1-Q4)",
+        "level": "Required"
+      },
+      {
+        "id": "C03",
+        "name": "Aging Receivables",
+        "level": "Required"
+      },
+      {
+        "id": "C04",
+        "name": "Aging Payables",
+        "level": "Required"
+      },
+      {
+        "id": "C05",
+        "name": "Trade References",
+        "level": "Required"
+      },
+      {
+        "id": "C06",
+        "name": "Purchase Orders",
+        "level": "If applicable"
+      },
+      {
+        "id": "C07",
+        "name": "Contracts / Award Letter(s)",
+        "level": "Required"
+      },
+      {
+        "id": "C08",
+        "name": "Sales Invoices",
+        "level": "Required"
+      },
+      {
+        "id": "C09",
+        "name": "Secretary's Certificate / Board Resolution",
+        "level": "Required if SEC-registered (N/A for DTI sole proprietor)"
+      },
+      {
+        "id": "C10",
+        "name": "Bank Statement Analysis",
+        "level": "Required"
+      },
+      {
+        "id": "C11",
+        "name": "Financial Statement Analysis",
+        "level": "Required"
+      },
+      {
+        "id": "C12",
+        "name": "Cash Flow Analysis",
+        "level": "Required"
+      },
+      {
+        "id": "C13",
+        "name": "Borrowing Data / Debt Service Capacity Analysis",
+        "level": "Required"
+      },
+      {
+        "id": "C14",
+        "name": "Ratio Analysis",
+        "level": "Required"
+      },
+      {
+        "id": "V01",
+        "name": "(CRO) Call Report - Secondary Interview & Visitation",
+        "level": "Required"
+      },
+      {
+        "id": "V02",
+        "name": "(CRO) Borrowing Data Sheet",
+        "level": "Required"
+      },
+      {
+        "id": "V03",
+        "name": "Business Verification Report - External CI",
+        "level": "Required"
+      },
+      {
+        "id": "V04",
+        "name": "Residence Verification Report - External CI",
+        "level": "Required"
+      },
+      {
+        "id": "V05",
+        "name": "BPLO and Barangay Verification",
+        "level": "Required"
+      },
+      {
+        "id": "V06",
+        "name": "Geo-tagged Photos",
+        "level": "Required"
+      },
+      {
+        "id": "V07",
+        "name": "Google Maps Printout",
+        "level": "Required"
+      },
+      {
+        "id": "V08",
+        "name": "Compliance File Review Certification",
+        "level": "Required"
+      }
+    ]
+  },
+  "ICT & technology": {
+    "industries": [
+      "Information and Communications Technology(ICT)",
+      "Telecom",
+      "Telecommunications",
+      "Technology",
+      "Computer",
+      "Software",
+      "SaaS",
+      "CRM",
+      "ERP"
+    ],
+    "requirements": [
+      {
+        "id": "E01",
+        "name": "Loan Application Form",
+        "level": "Required"
+      },
+      {
+        "id": "E02",
+        "name": "Data Privacy Consent (Signed)",
+        "level": "Required"
+      },
+      {
+        "id": "E03",
+        "name": "Valid IDs",
+        "level": "Required"
+      },
+      {
+        "id": "E04",
+        "name": "Proof of Address - Business",
+        "level": "Required"
+      },
+      {
+        "id": "E05",
+        "name": "Proof of Address - Borrowers",
+        "level": "Required"
+      },
+      {
+        "id": "E06",
+        "name": "Credit Life Insurance Application",
+        "level": "Required"
+      },
+      {
+        "id": "E07",
+        "name": "DTI / SEC Registration",
+        "level": "Required"
+      },
+      {
+        "id": "E08",
+        "name": "Articles and By-Laws",
+        "level": "Required if SEC-registered (N/A for DTI sole proprietor)"
+      },
+      {
+        "id": "E09",
+        "name": "GIS",
+        "level": "Required if SEC-registered (N/A for DTI sole proprietor)"
+      },
+      {
+        "id": "E10",
+        "name": "Mayor's Permit",
+        "level": "Required"
+      },
+      {
+        "id": "E11",
+        "name": "BIR Form 2303",
+        "level": "Required"
+      },
+      {
+        "id": "E12",
+        "name": "Barangay Permit",
+        "level": "Required"
+      },
+      {
+        "id": "E13",
+        "name": "Business Profile",
+        "level": "Required"
+      },
+      {
+        "id": "E14",
+        "name": "Audited Financial Statements (2023, 2024, 2025)",
+        "level": "Required if the business has audited FS (cut-off to confirm)"
+      },
+      {
+        "id": "E15",
+        "name": "ITR (2023, 2024, 2025)",
+        "level": "Required"
+      },
+      {
+        "id": "E16",
+        "name": "Existing Loan Schedule",
+        "level": "Required"
+      },
+      {
+        "id": "E17",
+        "name": "Bank Account & Authorised Signatory Disclosure Form",
+        "level": "Required"
+      },
+      {
+        "id": "E18",
+        "name": "Bank Statements (newest to oldest)",
+        "level": "Required"
+      },
+      {
+        "id": "E19",
+        "name": "Internal CI Report",
+        "level": "Required"
+      },
+      {
+        "id": "E20",
+        "name": "CRIF eKYC Checklist",
+        "level": "Required"
+      },
+      {
+        "id": "E21",
+        "name": "CRIF/CIC/NFIS/BAP/Loandex - Business",
+        "level": "Required"
+      },
+      {
+        "id": "E22",
+        "name": "CRIF/CIC/NFIS/BAP/Loandex - Borrower 1",
+        "level": "Required"
+      },
+      {
+        "id": "E23",
+        "name": "CRIF/CIC/NFIS/BAP/Loandex - Borrower 2",
+        "level": "Required if there is a Borrower 2"
+      },
+      {
+        "id": "E24",
+        "name": "AML / PEP / Sanctions Screening / Court Filings",
+        "level": "Required"
+      },
+      {
+        "id": "E25",
+        "name": "Adverse Media / Social Media / Online Search",
+        "level": "Required"
+      },
+      {
+        "id": "E26",
+        "name": "(CRO) First Call / Interview Report",
+        "level": "Required"
+      },
+      {
+        "id": "C01",
+        "name": "In-House Financial Statements (2025)",
+        "level": "Required"
+      },
+      {
+        "id": "C02",
+        "name": "Interim Financial Statements (Q1-Q4)",
+        "level": "Required"
+      },
+      {
+        "id": "C03",
+        "name": "Aging Receivables",
+        "level": "Required"
+      },
+      {
+        "id": "C04",
+        "name": "Aging Payables",
+        "level": "If applicable"
+      },
+      {
+        "id": "C05",
+        "name": "Trade References",
+        "level": "If applicable"
+      },
+      {
+        "id": "C06",
+        "name": "Purchase Orders",
+        "level": "If applicable"
+      },
+      {
+        "id": "C07",
+        "name": "Contracts / Award Letter(s)",
+        "level": "Required"
+      },
+      {
+        "id": "C08",
+        "name": "Sales Invoices",
+        "level": "Required"
+      },
+      {
+        "id": "C09",
+        "name": "Secretary's Certificate / Board Resolution",
+        "level": "Required if SEC-registered (N/A for DTI sole proprietor)"
+      },
+      {
+        "id": "C10",
+        "name": "Bank Statement Analysis",
+        "level": "Required"
+      },
+      {
+        "id": "C11",
+        "name": "Financial Statement Analysis",
+        "level": "Required"
+      },
+      {
+        "id": "C12",
+        "name": "Cash Flow Analysis",
+        "level": "Required"
+      },
+      {
+        "id": "C13",
+        "name": "Borrowing Data / Debt Service Capacity Analysis",
+        "level": "Required"
+      },
+      {
+        "id": "C14",
+        "name": "Ratio Analysis",
+        "level": "Required"
+      },
+      {
+        "id": "V01",
+        "name": "(CRO) Call Report - Secondary Interview & Visitation",
+        "level": "Required"
+      },
+      {
+        "id": "V02",
+        "name": "(CRO) Borrowing Data Sheet",
+        "level": "Required"
+      },
+      {
+        "id": "V03",
+        "name": "Business Verification Report - External CI",
+        "level": "Required"
+      },
+      {
+        "id": "V04",
+        "name": "Residence Verification Report - External CI",
+        "level": "Required"
+      },
+      {
+        "id": "V05",
+        "name": "BPLO and Barangay Verification",
+        "level": "Required"
+      },
+      {
+        "id": "V06",
+        "name": "Geo-tagged Photos",
+        "level": "Required"
+      },
+      {
+        "id": "V07",
+        "name": "Google Maps Printout",
+        "level": "Required"
+      },
+      {
+        "id": "V08",
+        "name": "Compliance File Review Certification",
+        "level": "Required"
+      }
+    ]
+  },
+  "Media, entertainment & marketing": {
+    "industries": [
+      "Media and Entertainment",
+      "Television",
+      "Broadcasting",
+      "Publishing",
+      "Newspaper Publishers",
+      "Internet Publishing",
+      "Music",
+      "Motion Picture & Video",
+      "Entertainment & Leisure",
+      "Sports",
+      "Advertising",
+      "Marketing"
+    ],
+    "requirements": [
+      {
+        "id": "E01",
+        "name": "Loan Application Form",
+        "level": "Required"
+      },
+      {
+        "id": "E02",
+        "name": "Data Privacy Consent (Signed)",
+        "level": "Required"
+      },
+      {
+        "id": "E03",
+        "name": "Valid IDs",
+        "level": "Required"
+      },
+      {
+        "id": "E04",
+        "name": "Proof of Address - Business",
+        "level": "Required"
+      },
+      {
+        "id": "E05",
+        "name": "Proof of Address - Borrowers",
+        "level": "Required"
+      },
+      {
+        "id": "E06",
+        "name": "Credit Life Insurance Application",
+        "level": "Required"
+      },
+      {
+        "id": "E07",
+        "name": "DTI / SEC Registration",
+        "level": "Required"
+      },
+      {
+        "id": "E08",
+        "name": "Articles and By-Laws",
+        "level": "Required if SEC-registered (N/A for DTI sole proprietor)"
+      },
+      {
+        "id": "E09",
+        "name": "GIS",
+        "level": "Required if SEC-registered (N/A for DTI sole proprietor)"
+      },
+      {
+        "id": "E10",
+        "name": "Mayor's Permit",
+        "level": "Required"
+      },
+      {
+        "id": "E11",
+        "name": "BIR Form 2303",
+        "level": "Required"
+      },
+      {
+        "id": "E12",
+        "name": "Barangay Permit",
+        "level": "Required"
+      },
+      {
+        "id": "E13",
+        "name": "Business Profile",
+        "level": "Required"
+      },
+      {
+        "id": "E14",
+        "name": "Audited Financial Statements (2023, 2024, 2025)",
+        "level": "Required if the business has audited FS (cut-off to confirm)"
+      },
+      {
+        "id": "E15",
+        "name": "ITR (2023, 2024, 2025)",
+        "level": "Required"
+      },
+      {
+        "id": "E16",
+        "name": "Existing Loan Schedule",
+        "level": "Required"
+      },
+      {
+        "id": "E17",
+        "name": "Bank Account & Authorised Signatory Disclosure Form",
+        "level": "Required"
+      },
+      {
+        "id": "E18",
+        "name": "Bank Statements (newest to oldest)",
+        "level": "Required"
+      },
+      {
+        "id": "E19",
+        "name": "Internal CI Report",
+        "level": "Required"
+      },
+      {
+        "id": "E20",
+        "name": "CRIF eKYC Checklist",
+        "level": "Required"
+      },
+      {
+        "id": "E21",
+        "name": "CRIF/CIC/NFIS/BAP/Loandex - Business",
+        "level": "Required"
+      },
+      {
+        "id": "E22",
+        "name": "CRIF/CIC/NFIS/BAP/Loandex - Borrower 1",
+        "level": "Required"
+      },
+      {
+        "id": "E23",
+        "name": "CRIF/CIC/NFIS/BAP/Loandex - Borrower 2",
+        "level": "Required if there is a Borrower 2"
+      },
+      {
+        "id": "E24",
+        "name": "AML / PEP / Sanctions Screening / Court Filings",
+        "level": "Required"
+      },
+      {
+        "id": "E25",
+        "name": "Adverse Media / Social Media / Online Search",
+        "level": "Required"
+      },
+      {
+        "id": "E26",
+        "name": "(CRO) First Call / Interview Report",
+        "level": "Required"
+      },
+      {
+        "id": "C01",
+        "name": "In-House Financial Statements (2025)",
+        "level": "Required"
+      },
+      {
+        "id": "C02",
+        "name": "Interim Financial Statements (Q1-Q4)",
+        "level": "Required"
+      },
+      {
+        "id": "C03",
+        "name": "Aging Receivables",
+        "level": "Required"
+      },
+      {
+        "id": "C04",
+        "name": "Aging Payables",
+        "level": "If applicable"
+      },
+      {
+        "id": "C05",
+        "name": "Trade References",
+        "level": "If applicable"
+      },
+      {
+        "id": "C06",
+        "name": "Purchase Orders",
+        "level": "If applicable"
+      },
+      {
+        "id": "C07",
+        "name": "Contracts / Award Letter(s)",
+        "level": "Required"
+      },
+      {
+        "id": "C08",
+        "name": "Sales Invoices",
+        "level": "Required"
+      },
+      {
+        "id": "C09",
+        "name": "Secretary's Certificate / Board Resolution",
+        "level": "Required if SEC-registered (N/A for DTI sole proprietor)"
+      },
+      {
+        "id": "C10",
+        "name": "Bank Statement Analysis",
+        "level": "Required"
+      },
+      {
+        "id": "C11",
+        "name": "Financial Statement Analysis",
+        "level": "Required"
+      },
+      {
+        "id": "C12",
+        "name": "Cash Flow Analysis",
+        "level": "Required"
+      },
+      {
+        "id": "C13",
+        "name": "Borrowing Data / Debt Service Capacity Analysis",
+        "level": "Required"
+      },
+      {
+        "id": "C14",
+        "name": "Ratio Analysis",
+        "level": "Required"
+      },
+      {
+        "id": "V01",
+        "name": "(CRO) Call Report - Secondary Interview & Visitation",
+        "level": "Required"
+      },
+      {
+        "id": "V02",
+        "name": "(CRO) Borrowing Data Sheet",
+        "level": "Required"
+      },
+      {
+        "id": "V03",
+        "name": "Business Verification Report - External CI",
+        "level": "Required"
+      },
+      {
+        "id": "V04",
+        "name": "Residence Verification Report - External CI",
+        "level": "Required"
+      },
+      {
+        "id": "V05",
+        "name": "BPLO and Barangay Verification",
+        "level": "Required"
+      },
+      {
+        "id": "V06",
+        "name": "Geo-tagged Photos",
+        "level": "Required"
+      },
+      {
+        "id": "V07",
+        "name": "Google Maps Printout",
+        "level": "Required"
+      },
+      {
+        "id": "V08",
+        "name": "Compliance File Review Certification",
+        "level": "Required"
+      }
+    ]
+  },
+  "Tourism, travel & hospitality": {
+    "industries": [
+      "Tourism & Hospitality",
+      "Travel"
+    ],
+    "requirements": [
+      {
+        "id": "E01",
+        "name": "Loan Application Form",
+        "level": "Required"
+      },
+      {
+        "id": "E02",
+        "name": "Data Privacy Consent (Signed)",
+        "level": "Required"
+      },
+      {
+        "id": "E03",
+        "name": "Valid IDs",
+        "level": "Required"
+      },
+      {
+        "id": "E04",
+        "name": "Proof of Address - Business",
+        "level": "Required"
+      },
+      {
+        "id": "E05",
+        "name": "Proof of Address - Borrowers",
+        "level": "Required"
+      },
+      {
+        "id": "E06",
+        "name": "Credit Life Insurance Application",
+        "level": "Required"
+      },
+      {
+        "id": "E07",
+        "name": "DTI / SEC Registration",
+        "level": "Required"
+      },
+      {
+        "id": "E08",
+        "name": "Articles and By-Laws",
+        "level": "Required if SEC-registered (N/A for DTI sole proprietor)"
+      },
+      {
+        "id": "E09",
+        "name": "GIS",
+        "level": "Required if SEC-registered (N/A for DTI sole proprietor)"
+      },
+      {
+        "id": "E10",
+        "name": "Mayor's Permit",
+        "level": "Required"
+      },
+      {
+        "id": "E11",
+        "name": "BIR Form 2303",
+        "level": "Required"
+      },
+      {
+        "id": "E12",
+        "name": "Barangay Permit",
+        "level": "Required"
+      },
+      {
+        "id": "E13",
+        "name": "Business Profile",
+        "level": "Required"
+      },
+      {
+        "id": "E14",
+        "name": "Audited Financial Statements (2023, 2024, 2025)",
+        "level": "Required if the business has audited FS (cut-off to confirm)"
+      },
+      {
+        "id": "E15",
+        "name": "ITR (2023, 2024, 2025)",
+        "level": "Required"
+      },
+      {
+        "id": "E16",
+        "name": "Existing Loan Schedule",
+        "level": "Required"
+      },
+      {
+        "id": "E17",
+        "name": "Bank Account & Authorised Signatory Disclosure Form",
+        "level": "Required"
+      },
+      {
+        "id": "E18",
+        "name": "Bank Statements (newest to oldest)",
+        "level": "Required"
+      },
+      {
+        "id": "E19",
+        "name": "Internal CI Report",
+        "level": "Required"
+      },
+      {
+        "id": "E20",
+        "name": "CRIF eKYC Checklist",
+        "level": "Required"
+      },
+      {
+        "id": "E21",
+        "name": "CRIF/CIC/NFIS/BAP/Loandex - Business",
+        "level": "Required"
+      },
+      {
+        "id": "E22",
+        "name": "CRIF/CIC/NFIS/BAP/Loandex - Borrower 1",
+        "level": "Required"
+      },
+      {
+        "id": "E23",
+        "name": "CRIF/CIC/NFIS/BAP/Loandex - Borrower 2",
+        "level": "Required if there is a Borrower 2"
+      },
+      {
+        "id": "E24",
+        "name": "AML / PEP / Sanctions Screening / Court Filings",
+        "level": "Required"
+      },
+      {
+        "id": "E25",
+        "name": "Adverse Media / Social Media / Online Search",
+        "level": "Required"
+      },
+      {
+        "id": "E26",
+        "name": "(CRO) First Call / Interview Report",
+        "level": "Required"
+      },
+      {
+        "id": "C01",
+        "name": "In-House Financial Statements (2025)",
+        "level": "Required"
+      },
+      {
+        "id": "C02",
+        "name": "Interim Financial Statements (Q1-Q4)",
+        "level": "Required"
+      },
+      {
+        "id": "C03",
+        "name": "Aging Receivables",
+        "level": "If applicable"
+      },
+      {
+        "id": "C04",
+        "name": "Aging Payables",
+        "level": "Required"
+      },
+      {
+        "id": "C05",
+        "name": "Trade References",
+        "level": "If applicable"
+      },
+      {
+        "id": "C07",
+        "name": "Contracts / Award Letter(s)",
+        "level": "If applicable"
+      },
+      {
+        "id": "C08",
+        "name": "Sales Invoices",
+        "level": "Required"
+      },
+      {
+        "id": "C09",
+        "name": "Secretary's Certificate / Board Resolution",
+        "level": "Required if SEC-registered (N/A for DTI sole proprietor)"
+      },
+      {
+        "id": "C10",
+        "name": "Bank Statement Analysis",
+        "level": "Required"
+      },
+      {
+        "id": "C11",
+        "name": "Financial Statement Analysis",
+        "level": "Required"
+      },
+      {
+        "id": "C12",
+        "name": "Cash Flow Analysis",
+        "level": "Required"
+      },
+      {
+        "id": "C13",
+        "name": "Borrowing Data / Debt Service Capacity Analysis",
+        "level": "Required"
+      },
+      {
+        "id": "C14",
+        "name": "Ratio Analysis",
+        "level": "Required"
+      },
+      {
+        "id": "V01",
+        "name": "(CRO) Call Report - Secondary Interview & Visitation",
+        "level": "Required"
+      },
+      {
+        "id": "V02",
+        "name": "(CRO) Borrowing Data Sheet",
+        "level": "Required"
+      },
+      {
+        "id": "V03",
+        "name": "Business Verification Report - External CI",
+        "level": "Required"
+      },
+      {
+        "id": "V04",
+        "name": "Residence Verification Report - External CI",
+        "level": "Required"
+      },
+      {
+        "id": "V05",
+        "name": "BPLO and Barangay Verification",
+        "level": "Required"
+      },
+      {
+        "id": "V06",
+        "name": "Geo-tagged Photos",
+        "level": "Required"
+      },
+      {
+        "id": "V07",
+        "name": "Google Maps Printout",
+        "level": "Required"
+      },
+      {
+        "id": "V08",
+        "name": "Compliance File Review Certification",
+        "level": "Required"
+      },
+      {
+        "id": "C06",
+        "name": "Purchase Orders",
+        "level": "Not applicable"
+      }
+    ]
+  },
+  "Professional services & education": {
+    "industries": [
+      "Service",
+      "Consulting",
+      "Legal",
+      "Accounting",
+      "Education"
+    ],
+    "requirements": [
+      {
+        "id": "E01",
+        "name": "Loan Application Form",
+        "level": "Required"
+      },
+      {
+        "id": "E02",
+        "name": "Data Privacy Consent (Signed)",
+        "level": "Required"
+      },
+      {
+        "id": "E03",
+        "name": "Valid IDs",
+        "level": "Required"
+      },
+      {
+        "id": "E04",
+        "name": "Proof of Address - Business",
+        "level": "Required"
+      },
+      {
+        "id": "E05",
+        "name": "Proof of Address - Borrowers",
+        "level": "Required"
+      },
+      {
+        "id": "E06",
+        "name": "Credit Life Insurance Application",
+        "level": "Required"
+      },
+      {
+        "id": "E07",
+        "name": "DTI / SEC Registration",
+        "level": "Required"
+      },
+      {
+        "id": "E08",
+        "name": "Articles and By-Laws",
+        "level": "Required if SEC-registered (N/A for DTI sole proprietor)"
+      },
+      {
+        "id": "E09",
+        "name": "GIS",
+        "level": "Required if SEC-registered (N/A for DTI sole proprietor)"
+      },
+      {
+        "id": "E10",
+        "name": "Mayor's Permit",
+        "level": "Required"
+      },
+      {
+        "id": "E11",
+        "name": "BIR Form 2303",
+        "level": "Required"
+      },
+      {
+        "id": "E12",
+        "name": "Barangay Permit",
+        "level": "Required"
+      },
+      {
+        "id": "E13",
+        "name": "Business Profile",
+        "level": "Required"
+      },
+      {
+        "id": "E14",
+        "name": "Audited Financial Statements (2023, 2024, 2025)",
+        "level": "Required if the business has audited FS (cut-off to confirm)"
+      },
+      {
+        "id": "E15",
+        "name": "ITR (2023, 2024, 2025)",
+        "level": "Required"
+      },
+      {
+        "id": "E16",
+        "name": "Existing Loan Schedule",
+        "level": "Required"
+      },
+      {
+        "id": "E17",
+        "name": "Bank Account & Authorised Signatory Disclosure Form",
+        "level": "Required"
+      },
+      {
+        "id": "E18",
+        "name": "Bank Statements (newest to oldest)",
+        "level": "Required"
+      },
+      {
+        "id": "E19",
+        "name": "Internal CI Report",
+        "level": "Required"
+      },
+      {
+        "id": "E20",
+        "name": "CRIF eKYC Checklist",
+        "level": "Required"
+      },
+      {
+        "id": "E21",
+        "name": "CRIF/CIC/NFIS/BAP/Loandex - Business",
+        "level": "Required"
+      },
+      {
+        "id": "E22",
+        "name": "CRIF/CIC/NFIS/BAP/Loandex - Borrower 1",
+        "level": "Required"
+      },
+      {
+        "id": "E23",
+        "name": "CRIF/CIC/NFIS/BAP/Loandex - Borrower 2",
+        "level": "Required if there is a Borrower 2"
+      },
+      {
+        "id": "E24",
+        "name": "AML / PEP / Sanctions Screening / Court Filings",
+        "level": "Required"
+      },
+      {
+        "id": "E25",
+        "name": "Adverse Media / Social Media / Online Search",
+        "level": "Required"
+      },
+      {
+        "id": "E26",
+        "name": "(CRO) First Call / Interview Report",
+        "level": "Required"
+      },
+      {
+        "id": "C01",
+        "name": "In-House Financial Statements (2025)",
+        "level": "Required"
+      },
+      {
+        "id": "C02",
+        "name": "Interim Financial Statements (Q1-Q4)",
+        "level": "Required"
+      },
+      {
+        "id": "C03",
+        "name": "Aging Receivables",
+        "level": "Required"
+      },
+      {
+        "id": "C04",
+        "name": "Aging Payables",
+        "level": "If applicable"
+      },
+      {
+        "id": "C05",
+        "name": "Trade References",
+        "level": "If applicable"
+      },
+      {
+        "id": "C07",
+        "name": "Contracts / Award Letter(s)",
+        "level": "Required"
+      },
+      {
+        "id": "C08",
+        "name": "Sales Invoices",
+        "level": "Required"
+      },
+      {
+        "id": "C09",
+        "name": "Secretary's Certificate / Board Resolution",
+        "level": "Required if SEC-registered (N/A for DTI sole proprietor)"
+      },
+      {
+        "id": "C10",
+        "name": "Bank Statement Analysis",
+        "level": "Required"
+      },
+      {
+        "id": "C11",
+        "name": "Financial Statement Analysis",
+        "level": "Required"
+      },
+      {
+        "id": "C12",
+        "name": "Cash Flow Analysis",
+        "level": "Required"
+      },
+      {
+        "id": "C13",
+        "name": "Borrowing Data / Debt Service Capacity Analysis",
+        "level": "Required"
+      },
+      {
+        "id": "C14",
+        "name": "Ratio Analysis",
+        "level": "Required"
+      },
+      {
+        "id": "V01",
+        "name": "(CRO) Call Report - Secondary Interview & Visitation",
+        "level": "Required"
+      },
+      {
+        "id": "V02",
+        "name": "(CRO) Borrowing Data Sheet",
+        "level": "Required"
+      },
+      {
+        "id": "V03",
+        "name": "Business Verification Report - External CI",
+        "level": "Required"
+      },
+      {
+        "id": "V04",
+        "name": "Residence Verification Report - External CI",
+        "level": "Required"
+      },
+      {
+        "id": "V05",
+        "name": "BPLO and Barangay Verification",
+        "level": "Required"
+      },
+      {
+        "id": "V06",
+        "name": "Geo-tagged Photos",
+        "level": "Required"
+      },
+      {
+        "id": "V07",
+        "name": "Google Maps Printout",
+        "level": "Required"
+      },
+      {
+        "id": "V08",
+        "name": "Compliance File Review Certification",
+        "level": "Required"
+      },
+      {
+        "id": "C06",
+        "name": "Purchase Orders",
+        "level": "Not applicable"
+      }
+    ]
+  },
+  "Manpower & executive search": {
+    "industries": [
+      "Manpower",
+      "Executive Search"
+    ],
+    "requirements": [
+      {
+        "id": "E01",
+        "name": "Loan Application Form",
+        "level": "Required"
+      },
+      {
+        "id": "E02",
+        "name": "Data Privacy Consent (Signed)",
+        "level": "Required"
+      },
+      {
+        "id": "E03",
+        "name": "Valid IDs",
+        "level": "Required"
+      },
+      {
+        "id": "E04",
+        "name": "Proof of Address - Business",
+        "level": "Required"
+      },
+      {
+        "id": "E05",
+        "name": "Proof of Address - Borrowers",
+        "level": "Required"
+      },
+      {
+        "id": "E06",
+        "name": "Credit Life Insurance Application",
+        "level": "Required"
+      },
+      {
+        "id": "E07",
+        "name": "DTI / SEC Registration",
+        "level": "Required"
+      },
+      {
+        "id": "E08",
+        "name": "Articles and By-Laws",
+        "level": "Required if SEC-registered (N/A for DTI sole proprietor)"
+      },
+      {
+        "id": "E09",
+        "name": "GIS",
+        "level": "Required if SEC-registered (N/A for DTI sole proprietor)"
+      },
+      {
+        "id": "E10",
+        "name": "Mayor's Permit",
+        "level": "Required"
+      },
+      {
+        "id": "E11",
+        "name": "BIR Form 2303",
+        "level": "Required"
+      },
+      {
+        "id": "E12",
+        "name": "Barangay Permit",
+        "level": "Required"
+      },
+      {
+        "id": "E13",
+        "name": "Business Profile",
+        "level": "Required"
+      },
+      {
+        "id": "E14",
+        "name": "Audited Financial Statements (2023, 2024, 2025)",
+        "level": "Required if the business has audited FS (cut-off to confirm)"
+      },
+      {
+        "id": "E15",
+        "name": "ITR (2023, 2024, 2025)",
+        "level": "Required"
+      },
+      {
+        "id": "E16",
+        "name": "Existing Loan Schedule",
+        "level": "Required"
+      },
+      {
+        "id": "E17",
+        "name": "Bank Account & Authorised Signatory Disclosure Form",
+        "level": "Required"
+      },
+      {
+        "id": "E18",
+        "name": "Bank Statements (newest to oldest)",
+        "level": "Required"
+      },
+      {
+        "id": "E19",
+        "name": "Internal CI Report",
+        "level": "Required"
+      },
+      {
+        "id": "E20",
+        "name": "CRIF eKYC Checklist",
+        "level": "Required"
+      },
+      {
+        "id": "E21",
+        "name": "CRIF/CIC/NFIS/BAP/Loandex - Business",
+        "level": "Required"
+      },
+      {
+        "id": "E22",
+        "name": "CRIF/CIC/NFIS/BAP/Loandex - Borrower 1",
+        "level": "Required"
+      },
+      {
+        "id": "E23",
+        "name": "CRIF/CIC/NFIS/BAP/Loandex - Borrower 2",
+        "level": "Required if there is a Borrower 2"
+      },
+      {
+        "id": "E24",
+        "name": "AML / PEP / Sanctions Screening / Court Filings",
+        "level": "Required"
+      },
+      {
+        "id": "E25",
+        "name": "Adverse Media / Social Media / Online Search",
+        "level": "Required"
+      },
+      {
+        "id": "E26",
+        "name": "(CRO) First Call / Interview Report",
+        "level": "Required"
+      },
+      {
+        "id": "C01",
+        "name": "In-House Financial Statements (2025)",
+        "level": "Required"
+      },
+      {
+        "id": "C02",
+        "name": "Interim Financial Statements (Q1-Q4)",
+        "level": "Required"
+      },
+      {
+        "id": "C03",
+        "name": "Aging Receivables",
+        "level": "Required"
+      },
+      {
+        "id": "C05",
+        "name": "Trade References",
+        "level": "If applicable"
+      },
+      {
+        "id": "C07",
+        "name": "Contracts / Award Letter(s)",
+        "level": "Required"
+      },
+      {
+        "id": "C08",
+        "name": "Sales Invoices",
+        "level": "Required"
+      },
+      {
+        "id": "C09",
+        "name": "Secretary's Certificate / Board Resolution",
+        "level": "Required if SEC-registered (N/A for DTI sole proprietor)"
+      },
+      {
+        "id": "C10",
+        "name": "Bank Statement Analysis",
+        "level": "Required"
+      },
+      {
+        "id": "C11",
+        "name": "Financial Statement Analysis",
+        "level": "Required"
+      },
+      {
+        "id": "C12",
+        "name": "Cash Flow Analysis",
+        "level": "Required"
+      },
+      {
+        "id": "C13",
+        "name": "Borrowing Data / Debt Service Capacity Analysis",
+        "level": "Required"
+      },
+      {
+        "id": "C14",
+        "name": "Ratio Analysis",
+        "level": "Required"
+      },
+      {
+        "id": "V01",
+        "name": "(CRO) Call Report - Secondary Interview & Visitation",
+        "level": "Required"
+      },
+      {
+        "id": "V02",
+        "name": "(CRO) Borrowing Data Sheet",
+        "level": "Required"
+      },
+      {
+        "id": "V03",
+        "name": "Business Verification Report - External CI",
+        "level": "Required"
+      },
+      {
+        "id": "V04",
+        "name": "Residence Verification Report - External CI",
+        "level": "Required"
+      },
+      {
+        "id": "V05",
+        "name": "BPLO and Barangay Verification",
+        "level": "Required"
+      },
+      {
+        "id": "V06",
+        "name": "Geo-tagged Photos",
+        "level": "Required"
+      },
+      {
+        "id": "V07",
+        "name": "Google Maps Printout",
+        "level": "Required"
+      },
+      {
+        "id": "V08",
+        "name": "Compliance File Review Certification",
+        "level": "Required"
+      },
+      {
+        "id": "C04",
+        "name": "Aging Payables",
+        "level": "Not applicable"
+      },
+      {
+        "id": "C06",
+        "name": "Purchase Orders",
+        "level": "Not applicable"
+      }
+    ]
+  },
+  "Financial services": {
+    "industries": [
+      "Finance",
+      "Financial Services",
+      "Banking",
+      "Investment Banking",
+      "Brokerage",
+      "Securities & Commodity Exchanges",
+      "Venture Capital",
+      "Private Equity",
+      "Pension Funds"
+    ],
+    "requirements": [
+      {
+        "id": "E01",
+        "name": "Loan Application Form",
+        "level": "Required"
+      },
+      {
+        "id": "E02",
+        "name": "Data Privacy Consent (Signed)",
+        "level": "Required"
+      },
+      {
+        "id": "E03",
+        "name": "Valid IDs",
+        "level": "Required"
+      },
+      {
+        "id": "E04",
+        "name": "Proof of Address - Business",
+        "level": "Required"
+      },
+      {
+        "id": "E05",
+        "name": "Proof of Address - Borrowers",
+        "level": "Required"
+      },
+      {
+        "id": "E06",
+        "name": "Credit Life Insurance Application",
+        "level": "Required"
+      },
+      {
+        "id": "E07",
+        "name": "DTI / SEC Registration",
+        "level": "Required"
+      },
+      {
+        "id": "E08",
+        "name": "Articles and By-Laws",
+        "level": "Required if SEC-registered (N/A for DTI sole proprietor)"
+      },
+      {
+        "id": "E09",
+        "name": "GIS",
+        "level": "Required if SEC-registered (N/A for DTI sole proprietor)"
+      },
+      {
+        "id": "E10",
+        "name": "Mayor's Permit",
+        "level": "Required"
+      },
+      {
+        "id": "E11",
+        "name": "BIR Form 2303",
+        "level": "Required"
+      },
+      {
+        "id": "E12",
+        "name": "Barangay Permit",
+        "level": "Required"
+      },
+      {
+        "id": "E13",
+        "name": "Business Profile",
+        "level": "Required"
+      },
+      {
+        "id": "E14",
+        "name": "Audited Financial Statements (2023, 2024, 2025)",
+        "level": "Required"
+      },
+      {
+        "id": "E15",
+        "name": "ITR (2023, 2024, 2025)",
+        "level": "Required"
+      },
+      {
+        "id": "E16",
+        "name": "Existing Loan Schedule",
+        "level": "Required"
+      },
+      {
+        "id": "E17",
+        "name": "Bank Account & Authorised Signatory Disclosure Form",
+        "level": "Required"
+      },
+      {
+        "id": "E18",
+        "name": "Bank Statements (newest to oldest)",
+        "level": "Required"
+      },
+      {
+        "id": "E19",
+        "name": "Internal CI Report",
+        "level": "Required"
+      },
+      {
+        "id": "E20",
+        "name": "CRIF eKYC Checklist",
+        "level": "Required"
+      },
+      {
+        "id": "E21",
+        "name": "CRIF/CIC/NFIS/BAP/Loandex - Business",
+        "level": "Required"
+      },
+      {
+        "id": "E22",
+        "name": "CRIF/CIC/NFIS/BAP/Loandex - Borrower 1",
+        "level": "Required"
+      },
+      {
+        "id": "E23",
+        "name": "CRIF/CIC/NFIS/BAP/Loandex - Borrower 2",
+        "level": "Required if there is a Borrower 2"
+      },
+      {
+        "id": "E24",
+        "name": "AML / PEP / Sanctions Screening / Court Filings",
+        "level": "Required"
+      },
+      {
+        "id": "E25",
+        "name": "Adverse Media / Social Media / Online Search",
+        "level": "Required"
+      },
+      {
+        "id": "E26",
+        "name": "(CRO) First Call / Interview Report",
+        "level": "Required"
+      },
+      {
+        "id": "C01",
+        "name": "In-House Financial Statements (2025)",
+        "level": "Required"
+      },
+      {
+        "id": "C02",
+        "name": "Interim Financial Statements (Q1-Q4)",
+        "level": "Required"
+      },
+      {
+        "id": "C03",
+        "name": "Aging Receivables",
+        "level": "Required"
+      },
+      {
+        "id": "C07",
+        "name": "Contracts / Award Letter(s)",
+        "level": "If applicable"
+      },
+      {
+        "id": "C09",
+        "name": "Secretary's Certificate / Board Resolution",
+        "level": "Required if SEC-registered (N/A for DTI sole proprietor)"
+      },
+      {
+        "id": "C10",
+        "name": "Bank Statement Analysis",
+        "level": "Required"
+      },
+      {
+        "id": "C11",
+        "name": "Financial Statement Analysis",
+        "level": "Required"
+      },
+      {
+        "id": "C12",
+        "name": "Cash Flow Analysis",
+        "level": "Required"
+      },
+      {
+        "id": "C13",
+        "name": "Borrowing Data / Debt Service Capacity Analysis",
+        "level": "Required"
+      },
+      {
+        "id": "C14",
+        "name": "Ratio Analysis",
+        "level": "Required"
+      },
+      {
+        "id": "V01",
+        "name": "(CRO) Call Report - Secondary Interview & Visitation",
+        "level": "Required"
+      },
+      {
+        "id": "V02",
+        "name": "(CRO) Borrowing Data Sheet",
+        "level": "Required"
+      },
+      {
+        "id": "V03",
+        "name": "Business Verification Report - External CI",
+        "level": "Required"
+      },
+      {
+        "id": "V04",
+        "name": "Residence Verification Report - External CI",
+        "level": "Required"
+      },
+      {
+        "id": "V05",
+        "name": "BPLO and Barangay Verification",
+        "level": "Required"
+      },
+      {
+        "id": "V06",
+        "name": "Geo-tagged Photos",
+        "level": "Required"
+      },
+      {
+        "id": "V07",
+        "name": "Google Maps Printout",
+        "level": "Required"
+      },
+      {
+        "id": "V08",
+        "name": "Compliance File Review Certification",
+        "level": "Required"
+      },
+      {
+        "id": "C04",
+        "name": "Aging Payables",
+        "level": "Not applicable"
+      },
+      {
+        "id": "C05",
+        "name": "Trade References",
+        "level": "Not applicable"
+      },
+      {
+        "id": "C06",
+        "name": "Purchase Orders",
+        "level": "Not applicable"
+      },
+      {
+        "id": "C08",
+        "name": "Sales Invoices",
+        "level": "Not applicable"
+      }
+    ]
+  },
+  "Agriculture": {
+    "industries": [
+      "Agriculture"
+    ],
+    "requirements": [
+      {
+        "id": "E01",
+        "name": "Loan Application Form",
+        "level": "Required"
+      },
+      {
+        "id": "E02",
+        "name": "Data Privacy Consent (Signed)",
+        "level": "Required"
+      },
+      {
+        "id": "E03",
+        "name": "Valid IDs",
+        "level": "Required"
+      },
+      {
+        "id": "E04",
+        "name": "Proof of Address - Business",
+        "level": "Required"
+      },
+      {
+        "id": "E05",
+        "name": "Proof of Address - Borrowers",
+        "level": "Required"
+      },
+      {
+        "id": "E06",
+        "name": "Credit Life Insurance Application",
+        "level": "Required"
+      },
+      {
+        "id": "E07",
+        "name": "DTI / SEC Registration",
+        "level": "Required"
+      },
+      {
+        "id": "E08",
+        "name": "Articles and By-Laws",
+        "level": "Required if SEC-registered (N/A for DTI sole proprietor)"
+      },
+      {
+        "id": "E09",
+        "name": "GIS",
+        "level": "Required if SEC-registered (N/A for DTI sole proprietor)"
+      },
+      {
+        "id": "E10",
+        "name": "Mayor's Permit",
+        "level": "Required"
+      },
+      {
+        "id": "E11",
+        "name": "BIR Form 2303",
+        "level": "Required"
+      },
+      {
+        "id": "E12",
+        "name": "Barangay Permit",
+        "level": "Required"
+      },
+      {
+        "id": "E13",
+        "name": "Business Profile",
+        "level": "Required"
+      },
+      {
+        "id": "E14",
+        "name": "Audited Financial Statements (2023, 2024, 2025)",
+        "level": "Required if the business has audited FS (cut-off to confirm)"
+      },
+      {
+        "id": "E15",
+        "name": "ITR (2023, 2024, 2025)",
+        "level": "Required"
+      },
+      {
+        "id": "E16",
+        "name": "Existing Loan Schedule",
+        "level": "Required"
+      },
+      {
+        "id": "E17",
+        "name": "Bank Account & Authorised Signatory Disclosure Form",
+        "level": "Required"
+      },
+      {
+        "id": "E18",
+        "name": "Bank Statements (newest to oldest)",
+        "level": "Required"
+      },
+      {
+        "id": "E19",
+        "name": "Internal CI Report",
+        "level": "Required"
+      },
+      {
+        "id": "E20",
+        "name": "CRIF eKYC Checklist",
+        "level": "Required"
+      },
+      {
+        "id": "E21",
+        "name": "CRIF/CIC/NFIS/BAP/Loandex - Business",
+        "level": "Required"
+      },
+      {
+        "id": "E22",
+        "name": "CRIF/CIC/NFIS/BAP/Loandex - Borrower 1",
+        "level": "Required"
+      },
+      {
+        "id": "E23",
+        "name": "CRIF/CIC/NFIS/BAP/Loandex - Borrower 2",
+        "level": "Required if there is a Borrower 2"
+      },
+      {
+        "id": "E24",
+        "name": "AML / PEP / Sanctions Screening / Court Filings",
+        "level": "Required"
+      },
+      {
+        "id": "E25",
+        "name": "Adverse Media / Social Media / Online Search",
+        "level": "Required"
+      },
+      {
+        "id": "E26",
+        "name": "(CRO) First Call / Interview Report",
+        "level": "Required"
+      },
+      {
+        "id": "C01",
+        "name": "In-House Financial Statements (2025)",
+        "level": "Required"
+      },
+      {
+        "id": "C02",
+        "name": "Interim Financial Statements (Q1-Q4)",
+        "level": "Required"
+      },
+      {
+        "id": "C03",
+        "name": "Aging Receivables",
+        "level": "If applicable"
+      },
+      {
+        "id": "C04",
+        "name": "Aging Payables",
+        "level": "If applicable"
+      },
+      {
+        "id": "C05",
+        "name": "Trade References",
+        "level": "Required"
+      },
+      {
+        "id": "C06",
+        "name": "Purchase Orders",
+        "level": "If applicable"
+      },
+      {
+        "id": "C07",
+        "name": "Contracts / Award Letter(s)",
+        "level": "If applicable"
+      },
+      {
+        "id": "C08",
+        "name": "Sales Invoices",
+        "level": "Required"
+      },
+      {
+        "id": "C09",
+        "name": "Secretary's Certificate / Board Resolution",
+        "level": "Required if SEC-registered (N/A for DTI sole proprietor)"
+      },
+      {
+        "id": "C10",
+        "name": "Bank Statement Analysis",
+        "level": "Required"
+      },
+      {
+        "id": "C11",
+        "name": "Financial Statement Analysis",
+        "level": "Required"
+      },
+      {
+        "id": "C12",
+        "name": "Cash Flow Analysis",
+        "level": "Required"
+      },
+      {
+        "id": "C13",
+        "name": "Borrowing Data / Debt Service Capacity Analysis",
+        "level": "Required"
+      },
+      {
+        "id": "C14",
+        "name": "Ratio Analysis",
+        "level": "Required"
+      },
+      {
+        "id": "V01",
+        "name": "(CRO) Call Report - Secondary Interview & Visitation",
+        "level": "Required"
+      },
+      {
+        "id": "V02",
+        "name": "(CRO) Borrowing Data Sheet",
+        "level": "Required"
+      },
+      {
+        "id": "V03",
+        "name": "Business Verification Report - External CI",
+        "level": "Required"
+      },
+      {
+        "id": "V04",
+        "name": "Residence Verification Report - External CI",
+        "level": "Required"
+      },
+      {
+        "id": "V05",
+        "name": "BPLO and Barangay Verification",
+        "level": "Required"
+      },
+      {
+        "id": "V06",
+        "name": "Geo-tagged Photos",
+        "level": "Required"
+      },
+      {
+        "id": "V07",
+        "name": "Google Maps Printout",
+        "level": "Required"
+      },
+      {
+        "id": "V08",
+        "name": "Compliance File Review Certification",
+        "level": "Required"
+      }
+    ]
+  },
+  "Nonprofit": {
+    "industries": [
+      "Nonprofit"
+    ],
+    "requirements": [
+      {
+        "id": "E01",
+        "name": "Loan Application Form",
+        "level": "Required"
+      },
+      {
+        "id": "E02",
+        "name": "Data Privacy Consent (Signed)",
+        "level": "Required"
+      },
+      {
+        "id": "E03",
+        "name": "Valid IDs",
+        "level": "Required"
+      },
+      {
+        "id": "E04",
+        "name": "Proof of Address - Business",
+        "level": "Required"
+      },
+      {
+        "id": "E05",
+        "name": "Proof of Address - Borrowers",
+        "level": "Required"
+      },
+      {
+        "id": "E06",
+        "name": "Credit Life Insurance Application",
+        "level": "Required"
+      },
+      {
+        "id": "E07",
+        "name": "DTI / SEC Registration",
+        "level": "Required"
+      },
+      {
+        "id": "E08",
+        "name": "Articles and By-Laws",
+        "level": "Required if SEC-registered (N/A for DTI sole proprietor)"
+      },
+      {
+        "id": "E09",
+        "name": "GIS",
+        "level": "Required if SEC-registered (N/A for DTI sole proprietor)"
+      },
+      {
+        "id": "E10",
+        "name": "Mayor's Permit",
+        "level": "If applicable"
+      },
+      {
+        "id": "E11",
+        "name": "BIR Form 2303",
+        "level": "Required"
+      },
+      {
+        "id": "E12",
+        "name": "Barangay Permit",
+        "level": "Required"
+      },
+      {
+        "id": "E13",
+        "name": "Business Profile",
+        "level": "Required"
+      },
+      {
+        "id": "E14",
+        "name": "Audited Financial Statements (2023, 2024, 2025)",
+        "level": "Required if the business has audited FS (cut-off to confirm)"
+      },
+      {
+        "id": "E15",
+        "name": "ITR (2023, 2024, 2025)",
+        "level": "If applicable"
+      },
+      {
+        "id": "E16",
+        "name": "Existing Loan Schedule",
+        "level": "Required"
+      },
+      {
+        "id": "E17",
+        "name": "Bank Account & Authorised Signatory Disclosure Form",
+        "level": "Required"
+      },
+      {
+        "id": "E18",
+        "name": "Bank Statements (newest to oldest)",
+        "level": "Required"
+      },
+      {
+        "id": "E19",
+        "name": "Internal CI Report",
+        "level": "Required"
+      },
+      {
+        "id": "E20",
+        "name": "CRIF eKYC Checklist",
+        "level": "Required"
+      },
+      {
+        "id": "E21",
+        "name": "CRIF/CIC/NFIS/BAP/Loandex - Business",
+        "level": "Required"
+      },
+      {
+        "id": "E22",
+        "name": "CRIF/CIC/NFIS/BAP/Loandex - Borrower 1",
+        "level": "Required"
+      },
+      {
+        "id": "E23",
+        "name": "CRIF/CIC/NFIS/BAP/Loandex - Borrower 2",
+        "level": "Required if there is a Borrower 2"
+      },
+      {
+        "id": "E24",
+        "name": "AML / PEP / Sanctions Screening / Court Filings",
+        "level": "Required"
+      },
+      {
+        "id": "E25",
+        "name": "Adverse Media / Social Media / Online Search",
+        "level": "Required"
+      },
+      {
+        "id": "E26",
+        "name": "(CRO) First Call / Interview Report",
+        "level": "Required"
+      },
+      {
+        "id": "C01",
+        "name": "In-House Financial Statements (2025)",
+        "level": "Required"
+      },
+      {
+        "id": "C02",
+        "name": "Interim Financial Statements (Q1-Q4)",
+        "level": "Required"
+      },
+      {
+        "id": "C04",
+        "name": "Aging Payables",
+        "level": "If applicable"
+      },
+      {
+        "id": "C07",
+        "name": "Contracts / Award Letter(s)",
+        "level": "If applicable"
+      },
+      {
+        "id": "C09",
+        "name": "Secretary's Certificate / Board Resolution",
+        "level": "Required if SEC-registered (N/A for DTI sole proprietor)"
+      },
+      {
+        "id": "C10",
+        "name": "Bank Statement Analysis",
+        "level": "Required"
+      },
+      {
+        "id": "C11",
+        "name": "Financial Statement Analysis",
+        "level": "Required"
+      },
+      {
+        "id": "C12",
+        "name": "Cash Flow Analysis",
+        "level": "Required"
+      },
+      {
+        "id": "C13",
+        "name": "Borrowing Data / Debt Service Capacity Analysis",
+        "level": "Required"
+      },
+      {
+        "id": "C14",
+        "name": "Ratio Analysis",
+        "level": "Required"
+      },
+      {
+        "id": "V01",
+        "name": "(CRO) Call Report - Secondary Interview & Visitation",
+        "level": "Required"
+      },
+      {
+        "id": "V02",
+        "name": "(CRO) Borrowing Data Sheet",
+        "level": "Required"
+      },
+      {
+        "id": "V03",
+        "name": "Business Verification Report - External CI",
+        "level": "Required"
+      },
+      {
+        "id": "V04",
+        "name": "Residence Verification Report - External CI",
+        "level": "Required"
+      },
+      {
+        "id": "V05",
+        "name": "BPLO and Barangay Verification",
+        "level": "Required"
+      },
+      {
+        "id": "V06",
+        "name": "Geo-tagged Photos",
+        "level": "Required"
+      },
+      {
+        "id": "V07",
+        "name": "Google Maps Printout",
+        "level": "Required"
+      },
+      {
+        "id": "V08",
+        "name": "Compliance File Review Certification",
+        "level": "Required"
+      },
+      {
+        "id": "C03",
+        "name": "Aging Receivables",
+        "level": "Not applicable"
+      },
+      {
+        "id": "C05",
+        "name": "Trade References",
+        "level": "Not applicable"
+      },
+      {
+        "id": "C06",
+        "name": "Purchase Orders",
+        "level": "Not applicable"
+      },
+      {
+        "id": "C08",
+        "name": "Sales Invoices",
+        "level": "Not applicable"
+      }
+    ]
+  }
+}

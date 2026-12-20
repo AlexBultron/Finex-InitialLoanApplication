@@ -3,6 +3,7 @@ import frappe
 from frappe.utils import now_datetime, get_datetime
 from frappe.utils.file_manager import save_file
 from finex_loan_application.setup import DATA, FILES
+from finex_loan_application.requirements import GROUPS, CLIENT_IDS
 
 def request_lead(token, lock=False):
     if not isinstance(token,str) or not re.fullmatch(r'[A-Za-z0-9_-]{43}',token): frappe.throw('Invalid or expired link')
@@ -40,6 +41,9 @@ def persist(token, final):
         if doc.finex_taxpayer_type not in ['Individual','Non-Individual']: frappe.throw('Invalid taxpayer type')
         if get_datetime(doc.finex_date_of_birth)>now_datetime(): frappe.throw('Invalid birth date')
         if not any(doc.get('finex_'+k) for k in ['sec_number','dti_bnn','cda_number']): frappe.throw('Business registration required')
+    group=doc.get("finex_industry_group")
+    if group and group not in GROUPS: frappe.throw("Invalid industry")
+    if final and not group: frappe.throw("Select industry")
     uploads=frappe.request.files
     for k in FILES:
         if k not in uploads or not uploads[k].filename: continue
@@ -53,7 +57,10 @@ def persist(token, final):
         for k in ['birth_certificate','valid_id_1','valid_id_2']:
             if not doc.get('finex_'+k): frappe.throw('Required: '+FILES[k])
         if not any(doc.get('finex_'+k) for k in ['bank_statements','itr']): frappe.throw('Provide bank statements or ITR')
-        doc.finex_submission='Under Review'
+        for item in GROUPS[group]['requirements']:
+            if item['id'] in CLIENT_IDS and item['level'].strip().lower()=='required' and not doc.get('finex_req_'+item['id'].lower()):
+                frappe.throw('Required: '+item['name'])
+        doc.finex_submission='Under Review' 
         doc.finex_token_hash=None
         doc.finex_link=None
     else:
