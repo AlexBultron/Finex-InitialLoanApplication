@@ -18,7 +18,7 @@ def validate(doc, method=None):
         for key in REVIEWS:
             field='finex_'+key+'_review'
             if doc.get(field)!=old.get(field):
-                if not set(frappe.get_roles()) & {'System Manager','FINEX Reviewer'}:
+                if not (doc.flags.finex_client_submission and doc.get(field) == 'Not Verified') and not set(frappe.get_roles()) & {'System Manager','FINEX Reviewer'}:
                     frappe.throw('Only authorized reviewers can verify documents')
                 if doc.get(field)=='Verified' and not doc.get('finex_'+key):
                     frappe.throw('Missing requirement: '+key)

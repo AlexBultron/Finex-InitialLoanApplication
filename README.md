@@ -24,3 +24,6 @@ Add a company privacy notice and consent audit, malware scanning/quarantine, upl
 
 ## Renamed app
 This package replaces the app identity finex_crm with finex_loan_application. Install on a site where the old app is not installed; existing installations require a planned migration, not a second installation.
+
+## v0.1.2 verification panel
+Back up the site, merge this source into your repository, run bench migrate, bench build --app finex_loan_application, clear site and website caches, and restart. The setup hook installs the panel and status options. Reviewers must have the existing FINEX Reviewer or System Manager role and field write permission. Save the Lead after changing statuses. Test with dummy documents before production. Existing customizations outside this archive must be merged manually.

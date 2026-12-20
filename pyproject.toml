@@ -1,10 +1,15 @@
 [project]
 name = "finex_loan_application"
+<<<<<<< Updated upstream
 <<<<<<< HEAD
 version = "0.1.1"
 =======
 description = "FINEX Loan Application and Document Verification System"
 >>>>>>> d1253c0 (Customize)
+=======
+version = "0.1.2"
+description = "FINEX Loan Application"
+>>>>>>> Stashed changes
 requires-python = ">=3.10"
 dependencies = []
 [build-system]

@@ -29,6 +29,8 @@ def persist(token, final):
         if k not in form: continue
         value=str(form.get(k) or '').strip()
         if len(value)>140: frappe.throw('Input too long')
+        if k in ('sec_number','dti_bnn','cda_number','bir_tin') and doc.get('finex_'+k) != (value or None):
+            doc.set('finex_'+k+'_review', 'Not Verified')
         doc.set('finex_'+k,value or None)
     if doc.finex_taxpayer_type and doc.finex_taxpayer_type not in ['Individual','Non-Individual']: frappe.throw('Invalid taxpayer type')
     if doc.finex_date_of_birth and get_datetime(doc.finex_date_of_birth)>now_datetime(): frappe.throw('Invalid birth date')
@@ -46,6 +48,7 @@ def persist(token, final):
         if not ext or len(data)>10*1024*1024: frappe.throw('Invalid file or exceeds 10 MB')
         f=save_file(k+'.'+ext,data,'Lead',doc.name,is_private=1,df='finex_'+k)
         doc.set('finex_'+k,f.file_url)
+        doc.set('finex_'+k+'_review', 'Not Verified')
     if final:
         for k in ['birth_certificate','valid_id_1','valid_id_2']:
             if not doc.get('finex_'+k): frappe.throw('Required: '+FILES[k])
@@ -57,5 +60,6 @@ def persist(token, final):
         doc.finex_submission='In Progress'
         doc.finex_draft_step=max(0,min(5,frappe.utils.cint(form.get('draft_step'))))
     doc.finex_last_saved=now_datetime()
+    doc.flags.finex_client_submission = True
     doc.save(ignore_permissions=True)
     return {'submitted':final,'saved':True,'files':[k for k in FILES if doc.get('finex_'+k)]}

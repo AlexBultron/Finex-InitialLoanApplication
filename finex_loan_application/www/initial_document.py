@@ -1,4 +1,5 @@
 import frappe
+<<<<<<< Updated upstream
 
 from finex_loan_application.api import request_lead
 from finex_loan_application.setup import DATA, FILES
@@ -70,4 +71,26 @@ def get_context(context):
         context.valid = False
         frappe.clear_messages()
 
+from finex_loan_application.api import request_lead
+from finex_loan_application.setup import DATA, FILES
+no_cache = 1
+
+def get_context(context):
+    context.no_cache = 1
+    context.token = (frappe.request.args.get('token') or '').strip()
+    context.valid = False
+    context.saved = {k: "" for k in DATA}
+    context.saved_files = []
+    context.saved_step = 0
+    context.fields = DATA
+    context.files = FILES
+    try:
+        doc = request_lead(context.token)
+        context.saved = {k: str(doc.get('finex_'+k) or '') for k in DATA}
+        context.saved_files = [k for k in FILES if doc.get('finex_'+k)]
+        context.saved_step = max(0,min(5,frappe.utils.cint(doc.get("finex_draft_step"))))
+        context.valid = True
+    except frappe.ValidationError:
+        frappe.clear_messages()
+>>>>>>> Stashed changes
     return context

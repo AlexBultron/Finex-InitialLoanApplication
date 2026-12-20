@@ -10,3 +10,5 @@ after_migrate = 'finex_loan_application.setup.install'
 doc_events = {'Lead': {'validate': 'finex_loan_application.workflow.validate', 'on_update': 'finex_loan_application.workflow.opportunity'}}
 doctype_js = {'Lead': 'public/js/lead.js'}
 doctype_list_js = {'Lead': 'public/js/lead_list.js'}
+
+app_include_css = ['/assets/finex_loan_application/css/verification.css']
