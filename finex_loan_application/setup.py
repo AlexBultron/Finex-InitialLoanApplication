@@ -22,6 +22,7 @@ def install():
     add('draft_step','Saved Step','Int',read_only=1)
     add('last_saved','Last Saved','Datetime',read_only=1)
     add('review_tab','Documents Review','Tab Break')
+    add('redesign_data','Digital Application Data','Long Text',read_only=1,permlevel=1)
     for key,label in DATA.items():
         add(key,label,'Date' if key=='date_of_birth' else 'Data',read_only=1,permlevel=1)
     for key,label in FILES.items():

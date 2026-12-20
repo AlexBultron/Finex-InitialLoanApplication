@@ -25,6 +25,14 @@ def validate(doc, method=None):
                 doc.finex_review_log=(doc.finex_review_log or '')+'\n'+str(now_datetime())+' '+frappe.session.user+' '+key+': '+str(doc.get(field))
     if doc.finex_stage=='Qualified':
         if doc.finex_submission!='Under Review': frappe.throw('Client submission required')
+        if doc.get('finex_redesign_data'):
+            if doc.finex_ci_status!='Success': frappe.throw('Complete CI compliance first')
+            from .redesign import state, required as is_required
+            from .requirements import GROUPS, CLIENT_IDS
+            values=state(doc).get('values',{})
+            for item in GROUPS[doc.finex_industry_group]['requirements']:
+                if item['id'] in CLIENT_IDS and is_required(item,values) and item['id'] not in ('E01','E02','E06','E08') and doc.get('finex_req_'+item['id'].lower()+'_review')!='Verified': frappe.throw('Verify: '+item['name'])
+            return
         required=['birth_certificate','valid_id_1','valid_id_2','bir_tin']
         if any(doc.get('finex_'+k+'_review')!='Verified' for k in required): frappe.throw('Verify identity and TIN first')
         if not any(doc.get('finex_'+k) and doc.get('finex_'+k+'_review')=='Verified' for k in ['sec_number','dti_bnn','cda_number']): frappe.throw('Verify applicable business registration')
