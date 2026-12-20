@@ -8,10 +8,12 @@ frappe.ui.form.on('Lead',{refresh(frm){if(frm.is_new())return; if(frm.doc.finex_
   const grid=$('<div class="fxv-summary">').appendTo(root);
   for(const k of keys){const v=values[k];if(v==null||v==='')continue;const cell=$('<div>').appendTo(grid);$('<small>').text(k.replaceAll('_',' ')).appendTo(cell);if(k.endsWith('signature')){if(typeof v==='string'&&/^data:image\/png;base64,[A-Za-z0-9+/=]+$/.test(v))$('<img>').attr('src',v).css({maxWidth:'100%',maxHeight:'120px'}).appendTo(cell);}else $('<div>').text(typeof v==='object'?JSON.stringify(v):String(v)).appendTo(cell);}
  }
- async function render(frm){ frm.toggle_display('finex_redesign_data',false);
+ let renderSequence=0;
+ async function render(frm){ const sequence=++renderSequence; frm.toggle_display('finex_redesign_data',false);
   const panel=frm.get_field('finex_verification_panel');if(!panel)return;const root=panel.$wrapper.empty();if(frm.is_new())return root.text('Save this Lead first.');
   const role=frappe.user.has_role('System Manager')||frappe.user.has_role('FINEX Reviewer');if(!role)return root.text('Authorized reviewers only.');
   let data;try{data=(await frappe.call({method:'finex_loan_application.verification.review_data',args:{lead:frm.doc.name}})).message;}catch(e){return root.text('Unable to load document review.');}
+  if(sequence!==renderSequence)return;
   root.empty();const box=$('<div class="fxv-panel">').appendTo(root);$('<h3>').text('Digital Application Data').appendTo(box);details(box,data.values);$('<p>').text(data.rows[0].digital?'Digital loan form saved':'Digital loan form incomplete').appendTo(box);
   function view(){const d=new frappe.ui.Dialog({title:'Digital Loan Application',size:'large',fields:[{fieldname:'summary',fieldtype:'HTML'}]});details(d.fields_dict.summary.$wrapper,data.values,true);d.show();}
   $('<button type="button" class="btn btn-default">').text('View Loan Application Form').on('click',view).appendTo(box);
@@ -23,11 +25,11 @@ frappe.ui.form.on('Lead',{refresh(frm){if(frm.is_new())return; if(frm.doc.finex_
   for(const r of data.rows){if(sections[r.id])$('<div class="fxv-section">').text(sections[r.id]).appendTo(list);const row=$('<div class="fxv-row">').appendTo(list),left=$('<div class="fxv-left">').appendTo(row);$('<strong>').text('▤  '+r.label).appendTo(left);const att=$('<div class="fxv-attachment">').appendTo(left);
    if(!r.files.length&&!r.digital)$('<span>').text('No evidence submitted').appendTo(att);
    for(const file of r.files){try{const url=new URL(file,location.origin);if(url.origin===location.origin&&url.pathname.startsWith('/private/files/'))$('<a target="_blank" rel="noopener noreferrer">').attr('href',url.href).text('View '+url.pathname.split('/').pop()).appendTo(att);}catch(e){}}
-   if(r.digital){if(r.id==='V07')$('<a target="_blank" rel="noopener noreferrer">').attr('href','https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(data.location)).text('View location').appendTo(att);else if(r.id==='V08')$('<span>').text(data.compliance).appendTo(att);else $('<button type="button" class="btn btn-default btn-xs">').text('View digital evidence').on('click',view).appendTo(att);}
+   if(r.digital){if(r.id==='V07')$('<a target="_blank" rel="noopener noreferrer">').attr('href','https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(data.location)).text('View location').appendTo(att);else if(r.id==='V08')$('<span>').text(data.compliance).appendTo(att);else $('<button type="button" class="btn btn-default btn-xs">').text(r.id==='E01'?'View submitted loan application':'View digital evidence').on('click',view).appendTo(att);}
    const status=states[r.status]?r.status:'Not Submitted';const pill=$('<div>').addClass('fxv-status '+states[status][0]).appendTo($('<div>').appendTo(row));$('<span>').text(states[status][1]).appendTo(pill);const select=$('<select>').attr('aria-label',r.label).appendTo(pill);for(const s of Object.keys(states))$('<option>').val(s).text(s).prop('disabled',s==='Not Submitted'||(!r.files.length&&!r.digital)).appendTo(select);select.val(status).prop('disabled',!data.writable||status==='Not Submitted');select.on('change',async function(){try{if(frm.is_dirty())throw Error();await frappe.call({method:'finex_loan_application.verification.set_status',args:{lead:frm.doc.name,key:r.id,status:this.value}});await frm.reload_doc();}catch(e){select.val(status);frappe.msgprint('Unable to update verification. Save Lead edits first.');}});
   }
  }
- frappe.ui.form.on('Lead',{refresh:render});
+ frappe.ui.form.on('Lead',{refresh:render, finex_review_tab:render});
 })();
 frappe.ui.form.on('Lead',{async refresh(frm){if(frm.is_new())return;const ready=await frappe.call({method:'finex_loan_application.ci.available',args:{lead:frm.doc.name}});if(!ready.message)return;frm.add_custom_button('CI Verification',()=>{
  frappe.prompt([{fieldname:'ci_id',label:'CI ID Number',fieldtype:'Data',reqd:1}],async values=>{try{await frappe.call({method:'finex_loan_application.ci.access',args:{lead:frm.doc.name,ci_id:values.ci_id}});open_ci(values.ci_id);}catch(e){frappe.msgprint('CI access denied. Check your assigned account and ID.');}},'CI Verification','Continue');

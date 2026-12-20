@@ -37,17 +37,21 @@ def install():
             if doc.get(field)!=status: updates[field]=status
         if updates: frappe.db.set_value('Lead',name,updates,update_modified=False)
 
-def evidence(doc,i):
+def raw_evidence(doc,i):
     from .redesign import state, loan_complete
     s=state(doc); v=s.get('values',{}); k=KEYS[i]
     files=list(s.get('files',{}).get(i,[]) or [])
     files += [doc.get('finex_'+x) for x in [k]+LEGACY.get(i,[]) if doc.get('finex_'+x)]
     digital={'E01':loan_complete(v),'E02':v.get('privacy_agree')=='yes' and bool(v.get('privacy_signature')),'E06':bool(v.get('insurance_number')),'E08':v.get('articles_agree')=='yes' and bool(v.get('articles_signature')),'V07':bool(doc.get('finex_ci_location')),'V08':doc.get('finex_ci_status') in ('Success','Denied')}.get(i,False)
-    if i in CLIENT_IDS and doc.get('finex_submission')!='Under Review':
-        submitted=s.get('submitted',{})
-        if i not in submitted: return [],False
-        if submitted[i]!=fingerprint(doc,i,files,digital): return [],False
     return list(dict.fromkeys(files)),digital
+
+def evidence(doc,i):
+    from .redesign import state
+    files,digital=raw_evidence(doc,i)
+    if i in CLIENT_IDS and doc.get('finex_submission')!='Under Review':
+        submitted=state(doc).get('submitted',{})
+        if submitted.get(i)!=fingerprint(doc,i,files,digital): return [],False
+    return files,digital
 
 def fingerprint(doc,i,files,digital):
     import hashlib,json

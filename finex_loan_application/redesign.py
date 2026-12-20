@@ -79,9 +79,8 @@ def save(token,final=0,submit_loan=0,submit_item=None):
         if not ok: frappe.throw('Complete the requirement before submitting')
         from .verification import fingerprint
         doc.finex_redesign_data=json.dumps(s,ensure_ascii=False)
-        urls=list(files.get(k,[]))
-        if doc.get('finex_req_'+k.lower()): urls.append(doc.get('finex_req_'+k.lower()))
-        s.setdefault('submitted',{})[k]=fingerprint(doc,k,urls,k in ('E01','E02','E06','E08'))
+        from .verification import raw_evidence
+        s.setdefault('submitted',{})[k]=fingerprint(doc,k,*raw_evidence(doc,k))
     if final:
         for k in ('first_name','last_name','gender','date_of_birth','industry_group','business_name','registration_type','registration_number','audited','loan_amount','loan_purpose','bir_tin'):
             if not values.get(k): frappe.throw('Required: '+k)
@@ -93,7 +92,7 @@ def save(token,final=0,submit_loan=0,submit_item=None):
             if k=='E02': ok=values.get('privacy_agree')=='yes' and bool(values.get('privacy_signature'))
             if k=='E06': ok=bool(values.get('insurance_number'))
             if k=='E08': ok=values.get('articles_agree')=='yes' and bool(values.get('articles_signature'))
-            if k in ('E04','E05','E09'): ok=ok and bool(values.get({'E04':'business_address','E05':'borrower_address','E09':'gis_number'}[k]))
+            if k in ('E04','E05','E07','E09'): ok=ok and bool(values.get({'E04':'business_address','E05':'borrower_address','E07':'registration_number','E09':'gis_number'}[k]))
             if required(item,values) and not ok: frappe.throw('Required: '+item['name'])
         doc.finex_submission='Under Review'; doc.finex_token_hash=None; doc.finex_link=None
     else: doc.finex_submission='In Progress'
