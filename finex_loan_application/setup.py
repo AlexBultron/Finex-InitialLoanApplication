@@ -15,7 +15,9 @@ def install():
     add('link','Initial Document Link',read_only=1,permlevel=1)
     add('token_hash','Token Hash',hidden=1,read_only=1,permlevel=1)
     add('expires','Link Expiration','Datetime',read_only=1,permlevel=1)
-    add('submission','Document Submission Status','Select',options='Not Requested\nPending\nUnder Review',default='Not Requested',read_only=1)
+    add('submission','Document Submission Status','Select',options='Not Requested\nPending\nIn Progress\nUnder Review',default='Not Requested',read_only=1)
+    add('draft_step','Saved Step','Int',read_only=1)
+    add('last_saved','Last Saved','Datetime',read_only=1)
     add('review_tab','Documents Review','Tab Break')
     for key,label in DATA.items():
         add(key,label,'Date' if key=='date_of_birth' else 'Data',read_only=1,permlevel=1)
@@ -25,4 +27,7 @@ def install():
         add(key+'_review',(FILES.get(key) or DATA[key])+' Verification','Select',options='Not Verified\nVerified\nRejected\nNot Applicable',default='Not Verified',permlevel=1)
     add('review_log','Verification Audit','Long Text',read_only=1,permlevel=1)
     add('opportunity','FINEX Opportunity','Link',options='Opportunity',read_only=1)
+    existing = frappe.db.exists('Custom Field', {'dt':'Lead','fieldname':'finex_stage'})
+    if existing:
+        fields = [f for f in fields if f['fieldname'] in ('finex_submission','finex_draft_step','finex_last_saved')]
     create_custom_fields({'Lead':fields},update=True)
